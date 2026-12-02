@@ -1,5 +1,1086 @@
 [
   {
+    "slug": "marketing-digital-deborah-salas-lopez",
+    "titulo": "Marketing Digital",
+    "empresa": "Deborah Salas López",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Competente en marketing digital y creación de contenido",
+    "salario": "$10,000 - $30,000 MXN/mes (~$508 - $1,520 USD/mes, negociable)",
+    "horario": "Flexible (Freelance)",
+    "tipo_contratacion": "Freelance",
+    "categorias": [
+      "espanol",
+      "marketing",
+      "freelance"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://torre.ai/s/7yIrX74au9",
+    "resumen": "Desarrolla contenido editorial, artículos y publicaciones para redes sociales sobre tendencias de moda, retail, branding y creatividad.",
+    "funciones": [
+      "Investigar y seleccionar tendencias de moda, retail, branding y creatividad.",
+      "Desarrollar contenido editorial para TFRA Insights (artículos, posts e historias de Instagram).",
+      "Redactar y adaptar contenido para redes sociales manteniendo la identidad de la marca.",
+      "Apoyar en la planeación y creación de contenido digital."
+    ],
+    "requisitos": [
+      "Español nativo o completamente fluido.",
+      "Experiencia competente en marketing digital.",
+      "Capacidad para cumplir tiempos de entrega y mantener coherencia editorial y visual."
+    ],
+    "beneficios": [
+      "Trabajo 100% remoto desde cualquier lugar.",
+      "Compensación negociable entre $10,000 y $30,000 MXN mensuales.",
+      "Desarrollo en estrategia de contenido, branding y dirección creativa."
+    ]
+  },
+  {
+    "slug": "software-engineer-analytics-menupp",
+    "titulo": "Software Engineer - Analytics",
+    "empresa": "Menüpp",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Sólida experiencia con Vue.js, Node.js, Firebase y analítica",
+    "salario": "$1,000 USD/mes + bonos de hasta 10%",
+    "horario": "Por proyecto (Duración: 1 mes)",
+    "tipo_contratacion": "Freelance",
+    "categorias": [
+      "espanol",
+      "tecnologia",
+      "freelance"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://torre.ai/s/pQKdYtNhgH",
+    "resumen": "Implementa soluciones escalables multi-tenant para gestionar píxeles de Meta y Google Tag Manager en más de 1,000 sitios de restaurantes bajo un mismo dominio.",
+    "funciones": [
+      "Implementar una solución escalable para manejar píxeles de seguimiento únicos por subruta (multi-tenant).",
+      "Configurar e integrar Pixel de Meta, Google Tag Manager y herramientas de analítica por cliente.",
+      "Asegurar el correcto disparo de eventos y separación de datos entre tenants."
+    ],
+    "requisitos": [
+      "Experiencia sólida con Vue.js, Node.js, Firebase y JavaScript.",
+      "Conocimiento práctico de plataformas multi-tenant y rutas dinámicas.",
+      "Experiencia configurando Pixel de Meta y Google Tag Manager (GTM).",
+      "Español nativo o completamente fluido."
+    ],
+    "beneficios": [
+      "Compensación base de $1,000 USD mensuales.",
+      "Bonos de hasta el 10% sobre la compensación base.",
+      "Trabajo 100% remoto desde cualquier lugar."
+    ]
+  },
+  {
+    "slug": "remote-it-sales-executive-famous-it-solutions",
+    "titulo": "Remote IT Sales Executive",
+    "empresa": "Famous IT Solutions",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés intermedio-avanzado",
+    "experiencia": "Conocimiento básico de servicios de TI y ventas",
+    "salario": "20% comisión (mes 1); $100 USD/mes + 2% comisión (desde mes 2)",
+    "horario": "Horarios flexibles",
+    "tipo_contratacion": "Freelance",
+    "categorias": [
+      "ingles",
+      "ventas",
+      "freelance"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://torre.ai/s/49pRNL8FLd",
+    "resumen": "Ejecutivo de ventas remotas de servicios de TI enfocado en captación de proyectos y clientes internacionales con esquema inicial por comisión.",
+    "funciones": [
+      "Prospectar y cerrar proyectos de servicios de TI con clientes internacionales.",
+      "Cumplir con la meta inicial de proyectos durante el primer mes.",
+      "Gestionar el seguimiento comercial a través de la plataforma oficial de la empresa."
+    ],
+    "requisitos": [
+      "Conocimientos básicos de servicios de TI.",
+      "Buenas habilidades de comunicación en inglés.",
+      "Experiencia en generación de leads es un plus."
+    ],
+    "beneficios": [
+      "Trabajo 100% remoto con horarios flexibles.",
+      "Esquema de comisiones del 20% por proyecto completado en el primer mes.",
+      "Posibilidad de contratación permanente a partir del segundo mes."
+    ]
+  },
+  {
+    "slug": "data-entry-dermocosmetica-tims",
+    "titulo": "Data Entry (Dermocosmética / Parafarmacia)",
+    "empresa": "TIMS",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español de España (impecable)",
+    "experiencia": "Experiencia comprobable como Data Entry y en dermocosmética/cosmética",
+    "salario": "Pago en USD vía Ontop (a convenir)",
+    "horario": "Medio tiempo (4 horas diarias, lunes a viernes)",
+    "tipo_contratacion": "Medio tiempo",
+    "categorias": [
+      "espanol",
+      "administracion",
+      "medio-tiempo"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://lnkd.in/p/d4CeCJw2",
+    "resumen": "Gestiona, depura y estructura catálogos extensos de productos de dermocosmética, cosmética y parafarmacia asegurando máxima precisión.",
+    "funciones": [
+      "Carga, actualización, depuración y estructuración de bases de datos y catálogos extensos.",
+      "Cruce, validación y comparación de datos provenientes de múltiples fuentes.",
+      "Control exhaustivo de calidad, ortografía y gramática en español de España."
+    ],
+    "requisitos": [
+      "Experiencia imprescindible como Data Entry manejando catálogos de gran volumen.",
+      "Dominio indispensable del sector dermocosmética, cosmética y/o parafarmacia.",
+      "Nivel medio-alto de Excel y Google Sheets (filtros, búsqueda y comparación).",
+      "Excelente dominio del español de España."
+    ],
+    "beneficios": [
+      "Modalidad 100% remota desde LATAM.",
+      "Jornada part-time de 4 horas diarias de lunes a viernes.",
+      "Pago en dólares estadounidenses mediante Ontop."
+    ]
+  },
+  {
+    "slug": "customer-service-representative-buckland",
+    "titulo": "Customer Service Representative (Aduanas y Logística)",
+    "empresa": "Buckland",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Bilingüe (Español / Inglés)",
+    "experiencia": "Mínimo 2 años en agencia aduanal o logística",
+    "salario": "Competitivo (a convenir)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "espanol",
+      "atencion-al-cliente"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://jobs.dayforcehcm.com/en-US/bcbl/CANDIDATEPORTAL/jobs/3042?src=LinkedIn",
+    "resumen": "Actúa como enlace entre Buckland y clientes de comercio exterior, brindando soporte en procesos aduanales, importación, exportación y seguimiento de envíos.",
+    "funciones": [
+      "Brindar atención de alto nivel a clientes, proveedores y transportistas.",
+      "Apoyar en el onboarding de nuevos clientes y gestión de cuentas en el sistema.",
+      "Asistir en procesos de despacho de importación y exportación en frontera.",
+      "Dar seguimiento oportuno al estatus de embarques y cumplimiento de órdenes."
+    ],
+    "requisitos": [
+      "Bachillerato concluido o equivalente.",
+      "Mínimo 2 años de experiencia en agencia aduanal o logística.",
+      "Conocimiento de legislación mexicana en comercio exterior.",
+      "Bilingüe en español e inglés; nivel intermedio de MS Office."
+    ],
+    "beneficios": [
+      "Contratación permanente de tiempo completo.",
+      "Trabajo 100% remoto en México."
+    ]
+  },
+  {
+    "slug": "ejecutivo-prospeccion-comercial-b2b-implemental-systems",
+    "titulo": "Ejecutivo/a de Prospección Comercial B2B",
+    "empresa": "Implemental Systems",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Mínimo 2 años en atención a clientes, ventas o telemarketing",
+    "salario": "$10,000 MXN fijos + bonos de $1,500 por reunión (objetivo $6,000/mes extra)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "ventas",
+      "call-center"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://www.linkedin.com/jobs/view/4495818094/",
+    "resumen": "Prospecta empresas objetivo por teléfono, correo y LinkedIn para agendar reuniones calificadas con el equipo de desarrollo de negocio.",
+    "funciones": [
+      "Investigar empresas objetivo e identificar tomadores de decisiones.",
+      "Contactar prospectos por teléfono, correo electrónico y LinkedIn para agendar reuniones.",
+      "Dar seguimiento riguroso a cada contacto y mantener actualizado el CRM."
+    ],
+    "requisitos": [
+      "Al menos 2 años de experiencia en atención a clientes, ventas o telemarketing.",
+      "Facilidad de palabra, seguridad al teléfono y excelente ortografía.",
+      "Experiencia usando algún CRM (deseable).",
+      "Residencia en México (deseable Estado de México)."
+    ],
+    "beneficios": [
+      "Sueldo fijo de $10,000 MXN mensuales + $1,500 MXN por cada reunión calificada.",
+      "Trabajo 100% remoto con capacitación desde el primer día.",
+      "Crecimiento hacia puestos de desarrollo comercial en equipo internacional."
+    ]
+  },
+  {
+    "slug": "sales-closer-rosenblum-law",
+    "titulo": "Sales Closer (Bilingüe)",
+    "empresa": "Rosenblum Law",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Bilingüe (Inglés y Español fluidos)",
+    "experiencia": "5+ años en cierre de ventas consultivas o de servicios",
+    "salario": "$8 - $10 USD/hora base + comisiones sin tope ($32,000 - $60,000+ MXN/mes)",
+    "horario": "Tiempo completo (40-45 horas/semana, sin llamadas en frío)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "ventas",
+      "call-center"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://rosenblum-law.breezy.hr/p/80ffc5f3aef7-sales-closer?source=LinkedIn",
+    "resumen": "Atiende consultas telefónicas entrantes de clientes en EE. UU. para convertir leads calificados en clientes de una firma legal en crecimiento, sin prospección en frío.",
+    "funciones": [
+      "Liderar consultas telefónicas diarias con alto volumen de clientes potenciales.",
+      "Escuchar, evaluar y convertir solicitudes entrantes en clientes.",
+      "Cumplir metas mensuales de cierre y colaborar con el equipo legal."
+    ],
+    "requisitos": [
+      "5+ años de experiencia en ventas consultivas o cierre de ventas de servicios.",
+      "Inglés y español fluidos con excelente comunicación.",
+      "Haber vivido en Estados Unidos al menos 6 meses (indispensable)."
+    ],
+    "beneficios": [
+      "Sueldo base de $8-$10 USD/hora más comisiones sin tope ($2,500-$3,500+ USD/mes promedio top).",
+      "Solo leads entrantes calificados, sin llamadas en frío ni horarios nocturnos.",
+      "Capacitación 1 a 1 con abogados y software provisto por la firma."
+    ]
+  },
+  {
+    "slug": "asesor-comercial-b2b-cyberpuerta",
+    "titulo": "Asesor Comercial B2B",
+    "empresa": "CyberPuerta",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Al menos 2 años formales en ventas y metas comerciales",
+    "salario": "$13,600 MXN base + bonos mensuales de hasta $7,350 MXN",
+    "horario": "Tiempo completo (8 horas, lunes a viernes)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "ventas"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://cyberpuerta.breezy.hr/6268",
+    "resumen": "Asesora a clientes empresariales en todo México en la compra de productos de cómputo y tecnología, administrando y desarrollando tu cartera B2B.",
+    "funciones": [
+      "Asesorar a clientes empresariales (B2B) en soluciones de cómputo y tecnología.",
+      "Administrar cartera de clientes y desarrollar nuevas cuentas en México.",
+      "Brindar seguimiento, servicio postventa e impulsar venta cruzada."
+    ],
+    "requisitos": [
+      "Mínimo 2 años de trayectoria estable en ventas formales bajo metas.",
+      "Preparatoria terminada (mínimo) y conocimientos en productos de tecnología y cómputo.",
+      "Espacio adecuado para trabajar desde casa."
+    ],
+    "beneficios": [
+      "Salario base de $13,600 MXN + bonos por objetivos ($5,800) y calidad ($1,550).",
+      "Aguinaldo de 30 días, fondo de ahorro, utilidades y bono de teletrabajo.",
+      "Contratación directa, capacitación pagada y descuento de empleado."
+    ]
+  },
+  {
+    "slug": "help-desk-representative-globaltize",
+    "titulo": "Help Desk Representative (Tier 1-2)",
+    "empresa": "Globaltize",
+    "paises": [
+      "México",
+      "Colombia"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español fluido (Inglés preferible)",
+    "experiencia": "1-3+ años en Help Desk o Soporte TI y manejo de ConnectWise PSA",
+    "salario": "Competitivo (a convenir)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "ingles",
+      "tecnologia",
+      "atencion-al-cliente"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://www.linkedin.com/jobs/view/4496780008/",
+    "resumen": "Brinda soporte técnico de nivel 1 y 2 gestionando tickets en ConnectWise PSA para resolver incidencias de hardware, software, redes y Microsoft 365.",
+    "funciones": [
+      "Proveer soporte técnico Tier 1-2 vía tickets, correo, chat y teléfono.",
+      "Gestionar, priorizar y documentar tickets en ConnectWise PSA.",
+      "Dar soporte a Microsoft 365, Windows/macOS, accesos, redes y onboarding de usuarios."
+    ],
+    "requisitos": [
+      "1 a 3+ años de experiencia en Help Desk, Service Desk o Soporte TI.",
+      "Experiencia práctica obligatoria con ConnectWise PSA.",
+      "Residir en Ciudad de México o Colombia.",
+      "Español fluido; buen nivel de inglés es preferible."
+    ],
+    "beneficios": [
+      "Trabajo 100% remoto con equipo distribuido.",
+      "Crecimiento técnico resolviendo retos reales de TI."
+    ]
+  },
+  {
+    "slug": "copywriter-mexico-zillow",
+    "titulo": "Copywriter, Mexico",
+    "empresa": "Zillow",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés nativo o casi nativo",
+    "experiencia": "Mínimo 5 años en redacción de contenido multiformato",
+    "salario": "Salario base competitivo + prestaciones + acciones (equity)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "marketing"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Mexico-City/Copywriter--Mexico_P751222-1?source=LinkedIn",
+    "resumen": "Redacta artículos, correos, copy web y guiones de video en inglés para la audiencia estadounidense de Zillow, colaborando con marketing y diseño.",
+    "funciones": [
+      "Crear contenido en diversos formatos: artículos extensos, emails, redes sociales, copy web y guiones.",
+      "Colaborar con Marketing y el equipo de Studio para alinear el contenido a metas estratégicas.",
+      "Editar y pulir piezas listas para publicación basándose en investigación y métricas."
+    ],
+    "requisitos": [
+      "Mínimo 5 años de experiencia relacionada o grado avanzado equivalente.",
+      "Inglés nativo o casi nativo (escrito y hablado) indispensable.",
+      "Portafolio de muestras de copywriting obligatorio al postular.",
+      "Residir en México con disponibilidad para viajes ocasionales a CDMX."
+    ],
+    "beneficios": [
+      "Salario competitivo, prestaciones y elegibilidad para acciones (equity).",
+      "Posición remota (teleworker) desde cualquier punto de México."
+    ]
+  },
+  {
+    "slug": "collections-specialist-mca-digital-executive",
+    "titulo": "Collections Specialist (MCA / B2B)",
+    "empresa": "Digital Executive",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado obligatorio",
+    "experiencia": "2+ años en cobranza B2B, préstamos comerciales o MCA",
+    "salario": "$2,000 USD/mes",
+    "horario": "Tiempo completo (9:00 AM - 5:00 PM EST)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "finanzas",
+      "call-center"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://www.linkedin.com/jobs/view/4496602793/",
+    "resumen": "Gestiona la cobranza B2B de cuentas comerciales morosas para una empresa de Merchant Cash Advance en EE. UU., negociando planes de pago y seguimiento en CRM.",
+    "funciones": [
+      "Contactar a comercios con pagos fallidos o detenidos por teléfono, correo y SMS.",
+      "Negociar reestructuras de pago, pagos ACH y transferencias con dueños de negocios.",
+      "Gestionar casos de quiebra, cartas UCC y escalación a despachos externos.",
+      "Documentar toda la gestión de cobranza en el CRM."
+    ],
+    "requisitos": [
+      "2+ años de experiencia en cobranza B2B de saldos altos, MCA o créditos comerciales.",
+      "Inglés verbal y escrito excelente (obligatorio).",
+      "Computadora propia con internet de alta velocidad y manejo de CRM."
+    ],
+    "beneficios": [
+      "Salario mensual de $2,000 USD.",
+      "Modalidad 100% remota con horario fijo de lunes a viernes."
+    ]
+  },
+  {
+    "slug": "analista-de-datos-neogen-corporation",
+    "titulo": "Analista de Datos",
+    "empresa": "Neogen Corporation",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés intermedio-alto",
+    "experiencia": "Más de 3 años en análisis de datos, Power BI, SAP y Excel avanzado",
+    "salario": "Competitivo (a convenir)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "ingles",
+      "datos",
+      "tecnologia"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://neogen.wd5.myworkdayjobs.com/es/neogencareers/job/Mexico---Remote/Analista-de-datos_REQ-11242?source=LinkedIn",
+    "resumen": "Desarrolla modelos estadísticos, dashboards en Power BI e informes de desempeño para las operaciones de LATAM integrando datos de Azure, ERP y 3PL.",
+    "funciones": [
+      "Crear modelos estadísticos, métricas y visualizaciones en Power BI y Excel.",
+      "Integrar datos de Microsoft Azure, Data Lake y ERPs (SAP Business One, Intelisis, TOTVS).",
+      "Preparar datos de POS, informes de costos de inventario y consolidación logística 3PL."
+    ],
+    "requisitos": [
+      "Licenciatura o ingeniería en Sistemas, Administración, Economía o afín.",
+      "Más de 3 años de experiencia con SAP, Power BI y Excel avanzado.",
+      "Conocimiento en Microsoft Azure y extracción vía API.",
+      "Inglés intermedio-alto (hablado y escrito)."
+    ],
+    "beneficios": [
+      "Trabajo 100% remoto desde México.",
+      "Participación en proyectos estratégicos regionales de LATAM."
+    ]
+  },
+  {
+    "slug": "community-manager-rush-street-interactive",
+    "titulo": "Community Manager (Sports & Entertainment)",
+    "empresa": "Rush Street Interactive",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español mexicano nativo + Inglés B1-B2",
+    "experiencia": "4+ años gestionando comunidades en deportes, entretenimiento o gaming",
+    "salario": "Competitivo (a convenir)",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "marketing"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6220006004?gh_src=57a974504us",
+    "resumen": "Gestiona y haz crecer las comunidades digitales de Rushbet en México, creando contenido deportivo en tiempo real bajo la normativa publicitaria de SEGOB.",
+    "funciones": [
+      "Ejecutar la estrategia diaria en Instagram, X, Facebook, TikTok, YouTube y Threads.",
+      "Participar en tiempo real en conversaciones de Liga MX, Selección Mexicana, boxeo y NFL.",
+      "Asegurar cumplimiento con normativas de SEGOB y juego responsable.",
+      "Analizar métricas de engagement, sentimiento y coordinar con creadores."
+    ],
+    "requisitos": [
+      "4+ años de experiencia en gestión de comunidades deportivas, entretenimiento o apuestas.",
+      "Español mexicano nativo y dominio de herramientas como Hootsuite, Sprout Social o Meta Business Suite.",
+      "Inglés nivel B1-B2 y autorización para trabajar en México."
+    ],
+    "beneficios": [
+      "Trabajo 100% remoto desde México.",
+      "Integración a un equipo internacional de marca y contenido."
+    ]
+  },
+  {
+    "slug": "tow-truck-dispatcher-gomez-investments",
+    "titulo": "Tow Truck Dispatcher (Con experiencia)",
+    "empresa": "Gomez Investments",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado obligatorio",
+    "experiencia": "Mínimo 2 años despachando grúas y usando Towbook",
+    "salario": "$18,000 - $45,000 MXN/mes",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "atencion-al-cliente",
+      "call-center"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=adc46fa9412137ac&from=shareddesktop_copy",
+    "resumen": "Coordina operadores de grúas y llamadas de asistencia vial en tiempo real utilizando el software Towbook para aseguradoras, clubes automotrices y clientes privados.",
+    "funciones": [
+      "Atender llamadas entrantes de grúas, rescate y asistencia vial.",
+      "Despachar operadores según ubicación, disponibilidad y equipo mediante Towbook.",
+      "Cotizar servicios, priorizar emergencias y monitorear tiempos de respuesta."
+    ],
+    "requisitos": [
+      "Mínimo 2 años de experiencia directa en despacho de grúas (sin excepciones).",
+      "Dominio comprobable del software Towbook (2 años requeridos).",
+      "Inglés fluido hablado y escrito."
+    ],
+    "beneficios": [
+      "Sueldo mensual competitivo entre $18,000 y $45,000 MXN según experiencia.",
+      "Trabajo 100% remoto de tiempo completo."
+    ]
+  },
+  {
+    "slug": "administrative-assistant-front-office-casa-de-la-familia",
+    "titulo": "Administrative Assistant - Front Office",
+    "empresa": "Casa de la Familia",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Bilingüe (Inglés y Español fluidos)",
+    "experiencia": "Experiencia previa como asistente administrativo o ejecutivo",
+    "salario": "$12 USD/hora",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "espanol",
+      "administracion"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=e5b65241ad874f84&from=shareddesktop_copy",
+    "resumen": "Brinda soporte administrativo remoto a Nogales Psychological Counseling (empresa hermana de Casa de la Familia), gestionando llamadas, citas, reportes y coordinación de oficina.",
+    "funciones": [
+      "Atender y canalizar llamadas telefónicas, organizar citas y tomar minutas de reuniones.",
+      "Redactar correos, reportes periódicos y mantener sistemas de archivo y listas de contactos.",
+      "Coordinar viajes, reportes de gastos y servir de enlace con clientes internos y externos."
+    ],
+    "requisitos": [
+      "Español e inglés fluidos.",
+      "Experiencia comprobable como asistente administrativo y dominio de MS Office (Excel y PowerPoint).",
+      "Haber tomado cursos en psicología o sociología."
+    ],
+    "beneficios": [
+      "Pago de $12 USD por hora.",
+      "Modalidad 100% remota (Home Office)."
+    ]
+  },
+  {
+    "slug": "sales-customer-service-va-go-hire-virtual",
+    "titulo": "Sales & Customer Service Virtual Assistant",
+    "empresa": "Go Hire Virtual",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado",
+    "experiencia": "Experiencia en servicio al cliente, soporte telefónico o asistencia virtual",
+    "salario": "$13,000 - $17,800 MXN/mes",
+    "horario": "Tiempo completo (40 hrs/semana, martes a sábado, horario Centro EE. UU.)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "atencion-al-cliente",
+      "administracion",
+      "ventas"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=f23c0f8250cd66d1&from=shareddesktop_copy",
+    "resumen": "Apoya a un negocio de belleza y cuidado personal en EE. UU. atendiendo llamadas, agendando citas, dando seguimiento a leads y realizando tareas administrativas.",
+    "funciones": [
+      "Atender llamadas entrantes y realizar llamadas de seguimiento a clientes y prospectos.",
+      "Gestionar reservas, reagendamientos y dudas por teléfono, SMS y correo.",
+      "Actualizar registros en el sistema, generar reportes y fomentar reseñas en Google."
+    ],
+    "requisitos": [
+      "Inglés hablado y escrito excelente.",
+      "Experiencia previa en atención al cliente, asistencia virtual o administrativa.",
+      "Disponibilidad martes a sábado en horario Centro de EE. UU. y uso de tracker de tiempo."
+    ],
+    "beneficios": [
+      "Sueldo mensual de $13,000 a $17,800 MXN.",
+      "Entrenamiento pagado de 10 días ($2 USD/hora) y trabajo 100% remoto."
+    ]
+  },
+  {
+    "slug": "international-ai-video-creator-nectar-consulting",
+    "titulo": "International - AI Video Creator",
+    "empresa": "Nectar Consulting",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés fluido",
+    "experiencia": "2+ años en edición de video y 6+ meses en flujos de video con IA",
+    "salario": "$33,000 - $45,000 USD/año",
+    "horario": "Tiempo completo",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "diseno",
+      "marketing",
+      "tecnologia"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=ea62b63e70911a30&from=shareddesktop_copy",
+    "resumen": "Produce videos de producto de alto impacto utilizando IA generativa (Higgsfield y Gemini) combinada con postproducción tradicional en After Effects y Premiere Pro.",
+    "funciones": [
+      "Generar secuencias de video de 30 segundos a 1+ minuto en Higgsfield e imágenes base en Gemini.",
+      "Convertir vistas 3D/CAD y fotos de producto en insumos precisos manteniendo consistencia visual.",
+      "Integrar locuciones con IA y pulir entregas finales en Adobe After Effects y Premiere Pro."
+    ],
+    "requisitos": [
+      "2+ años en edición de video tradicional y mínimo 6 meses en flujos de video con IA generativa.",
+      "Dominio demostrado de Higgsfield, Gemini, After Effects y Premiere Pro.",
+      "Inglés fluido hablado y escrito."
+    ],
+    "beneficios": [
+      "Compensación anual de $33,000 a $45,000 USD según experiencia.",
+      "Trabajo 100% remoto abierto a candidatos internacionales."
+    ]
+  },
+  {
+    "slug": "maestro-espanol-en-linea-yuyu-spanish-academy",
+    "titulo": "Maestro/a de Español en Línea",
+    "empresa": "Yuyu Spanish Academy",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Experiencia impartiendo clases de español (preferente ELE)",
+    "salario": "$150 - $200 MXN/hora",
+    "horario": "Flexible (10 a 20 horas por semana)",
+    "tipo_contratacion": "Medio tiempo",
+    "categorias": [
+      "espanol",
+      "educacion",
+      "medio-tiempo"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=c3af2ae373786159&from=shareddesktop_copy",
+    "resumen": "Imparte clases en línea individuales y grupales de español a estudiantes extranjeros principiantes e intermedios con materiales provistos por la academia.",
+    "funciones": [
+      "Impartir clases individuales y grupales en línea siguiendo los programas académicos.",
+      "Adaptar explicaciones y actividades a las necesidades de cada alumno.",
+      "Dar seguimiento al progreso estudiantil en coordinación con la dirección académica."
+    ],
+    "requisitos": [
+      "Español nativo o dominio avanzado con excelente gramática y ortografía.",
+      "Experiencia previa enseñando español, preferentemente como lengua extranjera (ELE).",
+      "Residencia en México y amplia disponibilidad de horarios."
+    ],
+    "beneficios": [
+      "Pago fijo de $150 a $200 MXN por hora/clase impartida.",
+      "Horarios flexibles, 100% en línea y materiales proporcionados por la academia."
+    ]
+  },
+  {
+    "slug": "remote-customer-support-representative-resolv-global",
+    "titulo": "Remote Customer Support Representative (Instrumentos Musicales)",
+    "empresa": "Resolv.Global",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado",
+    "experiencia": "Experiencia previa en servicio al cliente o soporte",
+    "salario": "$5.50 USD/hora",
+    "horario": "Tiempo completo (turnos alineados a horario EE. UU.)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "atencion-al-cliente",
+      "call-center"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=a95ad62b6d56d317&from=shareddesktop_copy",
+    "resumen": "Brinda soporte remoto en inglés a clientes y distribuidores sobre instrumentos musicales y productos relacionados, con equipo de cómputo proporcionado por la empresa.",
+    "funciones": [
+      "Atender consultas entrantes de clientes y distribuidores cumpliendo SLAs.",
+      "Investigar dudas sobre productos, documentar casos y escalar situaciones complejas.",
+      "Colaborar con departamentos internos para garantizar una excelente experiencia."
+    ],
+    "requisitos": [
+      "Experiencia previa en atención al cliente o soporte.",
+      "Inglés hablado y escrito excelente (enviar CV en inglés).",
+      "Residir en México y contar con internet Ethernet de al menos 25-30 Mbps y headset USB."
+    ],
+    "beneficios": [
+      "Tarifa de $5.50 USD por hora (contrato independiente).",
+      "La empresa proporciona el equipo de trabajo.",
+      "Modalidad 100% remota desde México."
+    ]
+  },
+  {
+    "slug": "video-editor-social-media-designer-virtuel-mexico",
+    "titulo": "Video Editor & Social Media Designer (Part-Time)",
+    "empresa": "Virtuel Mexico",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado",
+    "experiencia": "Experiencia previa en edición de video y diseño en Canva",
+    "salario": "$10,000 - $11,000 MXN netos/mes",
+    "horario": "Medio tiempo (20 horas/semana, 4 horas diarias)",
+    "tipo_contratacion": "Medio tiempo",
+    "categorias": [
+      "ingles",
+      "diseno",
+      "marketing",
+      "medio-tiempo"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=373a0736820617b0&from=shareddesktop_copy",
+    "resumen": "Edita videos cortos para redes sociales y diseña posts, carruseles e historias en Canva para tres cuentas en inglés, trabajando 4 horas al día de forma remota.",
+    "funciones": [
+      "Editar Reels, TikToks, Shorts, entrevistas y videos promocionales con subtítulos en inglés.",
+      "Diseñar publicaciones, carruseles e historias en Canva para ~3 cuentas de redes sociales.",
+      "Cumplir calendarios de contenido y mantener la identidad visual de cada marca."
+    ],
+    "requisitos": [
+      "Experiencia en edición de video (Premiere, After Effects, DaVinci, CapCut o similar) y Canva.",
+      "Inglés avanzado hablado y escrito (CV en inglés y portafolio obligatorios).",
+      "Disponibilidad de 20 horas semanales y trabajo autónomo."
+    ],
+    "beneficios": [
+      "Salario inicial de $10,000 a $11,000 MXN netos al mes por medio tiempo.",
+      "Posibilidad de transición a tiempo completo a largo plazo."
+    ]
+  },
+  {
+    "slug": "reclutador-freelance-operadores-gelf-tech",
+    "titulo": "Reclutador Freelance de Operadores de Transporte",
+    "empresa": "Gelf Tech",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Experiencia en reclutamiento, ventas, atención a clientes o call center",
+    "salario": "$600 MXN por ingreso confirmado (~$2,400 MXN/semana por resultados)",
+    "horario": "Horarios flexibles",
+    "tipo_contratacion": "Freelance",
+    "categorias": [
+      "espanol",
+      "reclutamiento",
+      "freelance"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=2ee3b81a8c137fa7&from=shareddesktop_copy",
+    "resumen": "Recluta operadores de transporte de carga en redes sociales y bolsas de trabajo, realizando filtros telefónicos y seguimiento hasta su ingreso confirmado.",
+    "funciones": [
+      "Publicar vacantes y buscar operadores en Facebook, Marketplace, WhatsApp e Indeed.",
+      "Realizar entrevistas iniciales por llamada y validar licencias, apto médico y experiencia.",
+      "Integrar expedientes digitales y coordinar asistencia a pruebas y exámenes."
+    ],
+    "requisitos": [
+      "Bachillerato concluido y experiencia en reclutamiento, ventas o call center.",
+      "Computadora/laptop y celular propios con internet estable.",
+      "Conformidad con esquema 100% por resultados sin sueldo base."
+    ],
+    "beneficios": [
+      "Pago semanal de $600 MXN por cada operador ingresado sin límite de contrataciones.",
+      "Horarios flexibles, modalidad 100% remota y capacitación virtual."
+    ]
+  },
+  {
+    "slug": "contador-publico-remoto-siconta",
+    "titulo": "Contador Público Remoto",
+    "empresa": "Siconta",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo (Inglés deseable)",
+    "experiencia": "Mínimo 10 años en contabilidad, despacho contable e impuestos",
+    "salario": "$15,000 MXN brutos/mes",
+    "horario": "Tiempo completo (45 horas/semana, lunes a viernes)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "finanzas"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=62eb8a259dd01451&from=shareddesktop_copy",
+    "resumen": "Lleva la contabilidad financiera, fiscal y cálculo de nóminas (IMSS/SAT) de clientes empresariales en modalidad 100% remota y dedicación exclusiva.",
+    "funciones": [
+      "Generar pólizas, conciliaciones, depuración de cuentas y estados financieros mensuales.",
+      "Calcular impuestos, nóminas e IMSS cumpliendo disposiciones fiscales vigentes.",
+      "Brindar atención y asesoría fiscal oportuna a clientes."
+    ],
+    "requisitos": [
+      "Licenciatura terminada en Contabilidad y mínimo 10 años de experiencia.",
+      "Dominio avanzado de Office 365 (Excel) y conocimientos en CONTALINK (plus).",
+      "Dedicación exclusiva (no freelance ni despacho propio) y equipo mínimo Core i5 / 8 GB RAM."
+    ],
+    "beneficios": [
+      "Sueldo mensual de $15,000 MXN brutos (12 meses por honorarios con opción a planta y prestaciones).",
+      "Trabajo 100% remoto con contratación inmediata."
+    ]
+  },
+  {
+    "slug": "representante-ventas-independiente-easyorder",
+    "titulo": "Representante de Ventas Independiente",
+    "empresa": "easyorder",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Experiencia vendiendo y consiguiendo clientes propios",
+    "salario": "$4,600 - $22,000 MXN/mes (100% comisión: $349 a $899 por venta)",
+    "horario": "Horarios flexibles",
+    "tipo_contratacion": "Contrato independiente",
+    "categorias": [
+      "espanol",
+      "ventas",
+      "freelance"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=aa12b409f08c5225&from=shareddesktop_copy",
+    "resumen": "Promueve y vende el sistema de punto de venta easyorder a restaurantes, taquerías y negocios de comida a tu propio ritmo con comisiones sin tope.",
+    "funciones": [
+      "Identificar restaurantes y negocios de comida que necesiten ordenar su operación.",
+      "Presentar el sistema easyorder por llamada, WhatsApp o videollamada.",
+      "Acompañar al cliente durante su prueba gratis hasta la contratación del plan."
+    ],
+    "requisitos": [
+      "Experiencia en ventas y prospección propia.",
+      "Facilidad de comunicación por teléfono y escrito; celular o PC con internet.",
+      "Deseable experiencia o contactos en el ramo restaurantero."
+    ],
+    "beneficios": [
+      "Comisiones de $349 MXN (Plan Plus) y $899 MXN (Plan Pro) sin límite de ganancias.",
+      "Capacitación en línea, cuenta demo y horarios totalmente flexibles."
+    ]
+  },
+  {
+    "slug": "customer-service-representative-abroadworks",
+    "titulo": "Customer Service Representative (Dispatching)",
+    "empresa": "AbroadWorks Inc.",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Bilingüe (Inglés y Español fluidos)",
+    "experiencia": "Mínimo 1 año en dispatching o agendamiento de servicios a domicilio",
+    "salario": "$5.00 - $7.00 USD/hora",
+    "horario": "Tiempo completo (domingo a viernes, 8:00 AM - 6:00 PM CST)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "espanol",
+      "atencion-al-cliente"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://jobs.olamee.com/org/01G682MQPFM8K0SAPMSZP3WQ3Q/job/customer-service-representative-27b44922-ffd7-43f1-927a-523cce8f446b",
+    "resumen": "Coordina citas, rutas y despacho diario de técnicos de servicios a domicilio en EE. UU., manteniendo comunicación bilingüe con clientes y subcontratistas.",
+    "funciones": [
+      "Agendar citas y asignar trabajos a técnicos según disponibilidad y zonas.",
+      "Confirmar citas, gestionar cambios del mismo día y dar seguimiento a cotizaciones.",
+      "Mantener registros actualizados en CRM de servicios de campo (Workiz, Housecall Pro, etc.)."
+    ],
+    "requisitos": [
+      "Inglés y español fluidos.",
+      "Al menos 1 año de experiencia en dispatching o scheduling en servicios a domicilio/campo.",
+      "Experiencia con CRM de servicios (Workiz preferido, Housecall Pro, Jobber o ServiceTitan).",
+      "Equipo propio, internet estable y disponibilidad para usar time-tracker."
+    ],
+    "beneficios": [
+      "Pago de $5 a $7 USD/hora con aumento anual garantizado del 5%.",
+      "Vacaciones pagadas progresivas (5 días el primer año) y descansos pagados.",
+      "Modalidad 100% remota desde cualquier país de LATAM."
+    ]
+  },
+  {
+    "slug": "medico-radiologo-remoto-salud-digna",
+    "titulo": "Médico Radiólogo (Remoto)",
+    "empresa": "Salud Digna",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo",
+    "experiencia": "Mínimo 1 año en interpretación de estudios radiológicos",
+    "salario": "Desde $50,000 MXN/mes + comisiones",
+    "horario": "Tiempo completo (horarios flexibles)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "salud"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=468153795c529860&from=shareddesktop_copy",
+    "resumen": "Realiza la interpretación remota de estudios radiológicos desde cualquier parte de México garantizando calidad diagnóstica y coordinación con el área técnica.",
+    "funciones": [
+      "Interpretar estudios radiológicos en tiempo y forma bajo estándares de calidad.",
+      "Mantener comunicación efectiva con el área técnica y solicitar repeticiones si es necesario.",
+      "Cumplir normativas vigentes y reportar incidencias oportunamente."
+    ],
+    "requisitos": [
+      "Médico con especialidad en Radiología, título, cédula federal y certificación vigente del CMRI.",
+      "Experiencia mínima de 1 año en interpretación de estudios radiológicos.",
+      "Deseable subespecialidad en mama, resonancia, oncología o pediatría."
+    ],
+    "beneficios": [
+      "Sueldo a partir de $50,000 MXN mensuales + esquema de comisiones.",
+      "Prestaciones de ley, seguro de gastos médicos mayores, seguro de vida y caja de ahorro.",
+      "Congreso nacional anual, recertificación, Totalpass y descuentos familiares."
+    ]
+  },
+  {
+    "slug": "sales-mx-manager-closers-ibac-consultores",
+    "titulo": "Sales MX Manager – Closers",
+    "empresa": "IBAC Consultores",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Inglés avanzado obligatorio",
+    "experiencia": "5+ años en ventas telefónicas y 2+ años liderando equipos de ventas",
+    "salario": "$2,000 - $2,500 USD/mes (~$35,000+ MXN) + bonos de equipo",
+    "horario": "Tiempo completo (7:00 AM - 4:00 PM hora Pacífico)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "ingles",
+      "ventas"
+    ],
+    "destacada": true,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=81e060cc4b6e6da5&from=shareddesktop_copy",
+    "resumen": "Construye, lidera y entrena a un equipo de 8 a 15 Closers para una agencia internacional de marketing digital, optimizando la conversión de citas calificadas.",
+    "funciones": [
+      "Reclutar, liderar y dar coaching basado en datos a un equipo de 8 a 15 Closers.",
+      "Revisar grabaciones de llamadas y desarrollar un playbook repetible de conversión.",
+      "Colaborar con Appointment Setters para mejorar calidad de leads y seguimiento."
+    ],
+    "requisitos": [
+      "5+ años de experiencia en call centers de ventas o inside sales.",
+      "Al menos 2 años liderando y desarrollando equipos de cierre de ventas.",
+      "Inglés avanzado obligatorio y residencia en México."
+    ],
+    "beneficios": [
+      "Compensación mensual de $2,000 a $2,500 USD + bonos por desempeño del equipo.",
+      "Trabajo 100% remoto con rol de liderazgo internacional."
+    ]
+  },
+  {
+    "slug": "ejecutivo-ventas-b2b-digamma-mexico",
+    "titulo": "Ejecutivo(a) de Ventas B2B – Servicios a Empresas",
+    "empresa": "DIGAMMA de México",
+    "paises": [
+      "México"
+    ],
+    "modalidad": "100% Remoto (Home Office)",
+    "idioma": "Español nativo + Inglés intermedio",
+    "experiencia": "3 a 5 años en ventas B2B de servicios y prospección",
+    "salario": "Desde $20,000 MXN/mes",
+    "horario": "Tiempo completo (lunes a viernes, 9:00 AM - 5:00 PM)",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "espanol",
+      "ventas"
+    ],
+    "destacada": false,
+    "verificada": true,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_limite": "2027-01-02",
+    "enlace_aplicacion": "https://mx.indeed.com/viewjob?jk=59ab4608bbe35356&from=shareddesktop_copy",
+    "resumen": "Prospecta, negocia y cierra ventas B2B de servicios industriales, regulatorios y de consultoría TI para clientes corporativos; la empresa capacita en el sector energético.",
+    "funciones": [
+      "Prospectar y conseguir clientes nuevos por teléfono, correo, LinkedIn y visitas.",
+      "Presentar propuestas comerciales en conjunto con el equipo técnico.",
+      "Negociar, cerrar ventas y dar seguimiento postventa para retención de clientes."
+    ],
+    "requisitos": [
+      "Licenciatura o ingeniería titulada (Administración, Negocios, Marketing, Industrial o afín).",
+      "3 a 5 años vendiendo servicios B2B y consiguiendo clientes propios.",
+      "Inglés nivel intermedio."
+    ],
+    "beneficios": [
+      "Sueldo base a partir de $20,000 MXN mensuales y prestaciones de ley + vacaciones superiores.",
+      "Laptop y celular de la empresa.",
+      "Horario de lunes a viernes con fines de semana libres y esquema remoto."
+    ]
+  },
+  {
     "slug": "appointment-setter-sdr-b2b-liberty-seller",
     "titulo": "Appointment Setter - SDR B2B",
     "empresa": "Liberty Seller",
