@@ -70,29 +70,36 @@
     <p style="font-size: 0.85rem; color: #64748b;">Aviso de seguridad: Nunca pagues dinero ni envíes datos bancarios para aplicar a un empleo. Si detectas un enlace roto o sospechoso, <a href="/contacto/">repórtalo aquí</a>.</p>
   </article>
 
-  <aside class="promo-box">
-    <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
-    <p style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #64748b; margin: 0 0 8px 0;">
-        Guías de preparación
-    </p>
-    <h3 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin: 0 0 12px 0;">
-        ¿Te interesa mejorar tu perfil antes de postularte?
-    </h3>
-    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
-        <li style="border-bottom: 1px solid #f1f5f9; padding-bottom: 10px;">
-            <a href="/blog/certificar-ingles-c1-gratis-home-office" style="color: #1e3a8a; font-weight: 600; text-decoration: none; font-size: 0.95rem; display: flex; justify-content: space-between; align-items: center;">
-                <span>Cómo subir tu inglés de B2 a C1 y certificarlo gratis para LinkedIn</span>
-                <span style="color: #64748b; font-size: 0.85rem;">Leer guía &rarr;</span>
-            </a>
-        </li>
-        <li>
-            <a href="/blog/" style="color: #475569; font-weight: 500; text-decoration: none; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center;">
-                <span>Ver todas las guías y recursos gratuitos para trabajo remoto</span>
-                <span style="color: #64748b; font-size: 0.85rem;">Ir al blog &rarr;</span>
-            </a>
-        </li>
-    </ul>
-</section>
+    {% if articulos_recomendados %}
+  <aside class="blog-rec-box" aria-label="Guías recomendadas antes de postularte">
+    <div class="blog-rec-header">
+      <div>
+        <span class="blog-eyebrow">Guías recomendadas para esta vacante</span>
+        <h2 class="blog-rec-title">Prepárate antes de postularte</h2>
+      </div>
+      <a href="/blog/" class="blog-view-all">Ir al blog →</a>
+    </div>
+    <div class="blog-rec-grid">
+      {% for art in articulos_recomendados %}
+      {% set img_src = art.imagen or art.portada or ('/static/portada-ingles-c1.jfif' if 'ingles' in art.slug else '') %}
+      <a href="/blog/{{ art.slug }}/" class="blog-rec-card">
+        <div class="blog-rec-thumb {% if not img_src %}blog-card-cover-fallback{% endif %}">
+          {% if img_src %}
+          <img src="{{ img_src }}" alt="{{ art.titulo }}" loading="lazy">
+          {% else %}
+          <span class="blog-cover-label">{{ art.categoria if art.categoria else 'Guía' }}</span>
+          {% endif %}
+        </div>
+        <div class="blog-rec-content">
+          {% if art.categoria %}<span class="blog-rec-cat">{{ art.categoria }}</span>{% endif %}
+          <h3>{{ art.titulo }}</h3>
+          <span class="blog-rec-cta">Leer guía →</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </aside>
+  {% endif %}
 
   {% if relacionadas %}
   <h2 class="section-title">Otras vacantes que podrían interesarte</h2>

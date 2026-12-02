@@ -55,6 +55,41 @@
 
   <div style="margin: 24px 0;"><!-- Adsterra pausado --><div id="container-20fd915db43d55e071e87d5b1aacb7de"></div></div>
 
+    {% if articulos %}
+  <section class="blog-featured-section" aria-label="Guías destacadas del blog">
+    <div class="blog-featured-header">
+      <div>
+        <span class="blog-eyebrow">Recursos gratuitos para conseguir empleo</span>
+        <h2 class="section-title" style="margin: 4px 0 0;">Guías destacadas para trabajar desde casa</h2>
+      </div>
+      <a href="/blog/" class="blog-view-all">Ver todas las guías →</a>
+    </div>
+    <div class="blog-cards-grid">
+      {% for art in articulos[:3] %}
+      {% set img_src = art.imagen or art.portada or ('/static/portada-ingles-c1.jfif' if 'ingles' in art.slug else '') %}
+      <article class="blog-card">
+        <a href="/blog/{{ art.slug }}/" class="blog-card-cover {% if not img_src %}blog-card-cover-fallback{% endif %}">
+          {% if img_src %}
+          <img src="{{ img_src }}" alt="{{ art.titulo }}" loading="lazy">
+          {% else %}
+          <span class="blog-cover-label">{{ art.categoria if art.categoria else 'Guía Home Office' }}</span>
+          {% endif %}
+        </a>
+        <div class="blog-card-body">
+          <div class="badges" style="margin-bottom: 8px;">
+            {% if art.categoria %}<span class="badge badge-cat">{{ art.categoria }}</span>{% endif %}
+            {% if art.lectura %}<span class="badge badge-cat">⏱ {{ art.lectura }}</span>{% endif %}
+          </div>
+          <h3 class="blog-card-title"><a href="/blog/{{ art.slug }}/">{{ art.titulo }}</a></h3>
+          <p class="blog-card-desc">{{ art.descripcion }}</p>
+          <a href="/blog/{{ art.slug }}/" class="blog-card-link">Leer guía completa →</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <h2 class="section-title">Últimas vacantes publicadas</h2>
   <div class="job-list">
     {% for v in vacantes %}
@@ -100,23 +135,6 @@
     <p>Muchas empresas remotas descartan CVs antes de leerlos por errores de formato. Revisa nuestra guía gratuita o consigue una plantilla lista para usar.</p>
     <a href="/blog/como-hacer-curriculum-formato-ats-trabajo-remoto/" class="btn btn-accent">Leer guía de CV ATS</a>
   </aside>
-
-  {% if articulos %}
-  <h2 class="section-title">Guías recientes para trabajar desde casa</h2>
-  <div class="job-list">
-    {% for art in articulos[:3] %}
-    <article class="job-card">
-      <div class="badges">
-        <span class="badge badge-cat">{{ art.categoria }}</span>
-        <span class="badge badge-cat">⏱ {{ art.lectura }}</span>
-      </div>
-      <h3 class="job-title"><a href="/blog/{{ art.slug }}/">{{ art.titulo }}</a></h3>
-      <p class="job-summary">{{ art.descripcion }}</p>
-      <a href="/blog/{{ art.slug }}/">Leer artículo completo →</a>
-    </article>
-    {% endfor %}
-  </div>
-  {% endif %}
 </div>
 {% endblock %}
 

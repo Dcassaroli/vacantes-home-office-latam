@@ -129,6 +129,26 @@ def write_page(rel_path: str, html: str):
     target.write_text(html, encoding="utf-8")
 
 
+
+def get_recommended_articles(v: dict, articulos: list) -> list:
+    if not articulos:
+        return []
+    idioma_txt = (v.get("idioma") or "").lower()
+    cats = [c.lower() for c in v.get("categorias", [])]
+    es_ingles = ("ingl" in idioma_txt) or ("biling" in idioma_txt) or ("ingles" in cats) or ("bilingues" in cats)
+
+    def score(art):
+        texto = f"{art.get('slug', '')} {art.get('titulo', '')}".lower()
+        if es_ingles and ("ingles" in texto or "b2" in texto or "c1" in texto):
+            return 0
+        if "curriculum" in texto or "ats" in texto or "cv" in texto:
+            return 1
+        if "estafa" in texto:
+            return 2
+        return 3
+
+    return sorted(articulos, key=score)[:3]
+
 def main():
     today = date.today()
     year = today.year
@@ -224,6 +244,7 @@ def main():
                 og_type="article",
                 v=v,
                 relacionadas=relacionadas,
+                articulos_recomendados=get_recommended_articles(v, articulos),
                 job_schema=build_job_schema(v),
             ),
         )
