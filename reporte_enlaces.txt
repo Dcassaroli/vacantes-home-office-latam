@@ -1,0 +1,142 @@
+REPORTE DE VACANTES A REVISAR
+=============================
+
+[CAIDA] LATAM Sales Trainer – iGaming (Empresa Internacional iGaming) -> HTTP 404 (No existe)
+  URL: https://lnkd.in/p/gHu8-yet
+[CAIDA] SDR / Appointment Setter (Upcision) -> HTTP 404 (No existe)
+  URL: https://www.linkedin.com/jobs/view/4490390272/
+[CAIDA] Collections Officer - Outbound Calls (Remote, LATAM) (Smart Apartment Data) -> HTTP 404 (No existe)
+  URL: https://www.linkedin.com/jobs/view/4482709791/
+[CAIDA] Technical Support Agent - LATAM (Alea) -> HTTP 410 (No existe)
+  URL: https://alea.teamtailor.com/jobs/8589958-technical-support-agent-latam
+[CAIDA] Bilingual Assistant Video Editor - Remote (Keywords Studios) -> HTTP 404 (No existe)
+  URL: https://www.linkedin.com/jobs/view/4476358481/
+[CAIDA] Especialista Bilingüe de Servicio al Cliente (Español/Inglés) (TalentPop App) -> HTTP 404 (No existe)
+  URL: https://www.linkedin.com/jobs/view/4487134035/
+[ERROR] Call Center Agent II (México) (HealthEdge) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=9485849e5d8207bd
+[ERROR] Customer Service Representative (Teléfono, Chat y Correo) (Omnie) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ca1d4bc025cda04f
+[ERROR] Bilingual Administrative Assistant (Solvo Global SAS) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=dffa3c25b989b64a
+[ERROR] Part-Time Remote Operations Assistant (Scheduling & Photoshop) (LA Photo Booth Rentals) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ed0c9024e05370bf
+[ERROR] Recruiting Assistant – Remoto (LATAM) (High Light Electric (Mendoza Companies)) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=40a57da717a1b6cf
+[ERROR] Appointment Setter / Agendador(a) de Citas (Educación y Coaching) (Zen Lingo Lab) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=bd27b6ce023f57d4
+[ERROR] B2B Cold Caller / SDR (Agencia de Marketing Digital) (Hype Hyperion LLC) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=79a6e2a96a060de6
+[ERROR] Agente de Ventas (Medio Tiempo) (X-Plora Marketing) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=b051f402b9e7ca38
+[ERROR] Agente Bilingüe de Llamadas en Frío (Transferencias en Vivo) (GORETII LLC) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ac8f95bc645dcec3
+[ERROR] Appointment Setter (Medio Tiempo) (People360) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=e7d7303d812d4e99
+[ERROR] Creador Freelance de Videos con IA para Redes Sociales (Línea Italia (Creaciones Industriales S.A. de C.V.)) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=1d9fa8a83cbf4426
+[ERROR] Phone Sales Rep (Base + Comisiones) (Liquid Lawn) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=391bd30270b1c94d
+[ERROR] CapCut Video Editor (Baja Call Center Inc) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ccfb4fd2b67fec15
+[ERROR] Video Editor - Paid Ads (LATAM) (Ovation Law Firm) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=5d32062506c72b67
+[ERROR] Short-Form Video Editor & Content Creator (DMedia) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=af30b286e16c0fda
+[ERROR] Customer Service Representative (E-commerce / Shopify) (Omnie) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ca1d4bc025cda04f
+[ERROR] Customer Support Agent (Bilingüe / Tech) (TripleTen) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=4e3bf17f812a709c
+[ERROR] Agent, Customer Experience (Havenly) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=387105cc4099e642
+[ERROR] IT Service Desk Agent II (Workseasy) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=879642e3f9fe7a40
+[ERROR] Analista de Datos (Power BI / Azure / SAP) (Neogen) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=ae4571cbf05d6092
+[ERROR] Especialista en Soporte de IT (Zoho / Google Workspace) (Anequim) -> HTTP 401
+  URL: https://mx.indeed.com/viewjob?jk=070c74dda585a5da
+[REVISAR_MANUAL] Ejecutivo/a de Prospección Comercial B2B (Implemental Systems) -> HTTP 429 (Bloqueo anti-bot)
+  URL: https://www.linkedin.com/jobs/view/4495818094/
+[REVISAR_MANUAL] Help Desk Representative (Tier 1-2) (Globaltize) -> HTTP 429 (Bloqueo anti-bot)
+  URL: https://www.linkedin.com/jobs/view/4496780008/
+[REVISAR_MANUAL] Tow Truck Dispatcher (Con experiencia) (Gomez Investments) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=adc46fa9412137ac&from=shareddesktop_copy
+[REVISAR_MANUAL] Administrative Assistant - Front Office (Casa de la Familia) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=e5b65241ad874f84&from=shareddesktop_copy
+[REVISAR_MANUAL] Sales & Customer Service Virtual Assistant (Go Hire Virtual) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=f23c0f8250cd66d1&from=shareddesktop_copy
+[REVISAR_MANUAL] International - AI Video Creator (Nectar Consulting) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=ea62b63e70911a30&from=shareddesktop_copy
+[REVISAR_MANUAL] Maestro/a de Español en Línea (Yuyu Spanish Academy) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=c3af2ae373786159&from=shareddesktop_copy
+[REVISAR_MANUAL] Remote Customer Support Representative (Instrumentos Musicales) (Resolv.Global) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=a95ad62b6d56d317&from=shareddesktop_copy
+[REVISAR_MANUAL] Video Editor & Social Media Designer (Part-Time) (Virtuel Mexico) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=373a0736820617b0&from=shareddesktop_copy
+[REVISAR_MANUAL] Reclutador Freelance de Operadores de Transporte (Gelf Tech) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=2ee3b81a8c137fa7&from=shareddesktop_copy
+[REVISAR_MANUAL] Contador Público Remoto (Siconta) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=62eb8a259dd01451&from=shareddesktop_copy
+[REVISAR_MANUAL] Representante de Ventas Independiente (easyorder) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=aa12b409f08c5225&from=shareddesktop_copy
+[REVISAR_MANUAL] Médico Radiólogo (Remoto) (Salud Digna) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=468153795c529860&from=shareddesktop_copy
+[REVISAR_MANUAL] Ejecutivo(a) de Ventas B2B – Servicios a Empresas (DIGAMMA de México) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=59ab4608bbe35356&from=shareddesktop_copy
+[REVISAR_MANUAL] Sales MX Manager – Closers (IBAC Consultores) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=81e060cc4b6e6da5&from=shareddesktop_copy
+[REVISAR_MANUAL] Bilingual Virtual Assistant (English/Spanish) - Receptionist (GoLean Health) -> HTTP 429 (Bloqueo anti-bot)
+  URL: https://www.linkedin.com/jobs/view/4479912757/
+[REVISAR_MANUAL] Customer Service & Sales Agent (AGS Youth Soccer Club (Community Sports Partners)) -> HTTP 429 (Bloqueo anti-bot)
+  URL: https://www.linkedin.com/jobs/view/4493384185/
+[REVISAR_MANUAL] Bilingual Call Center Salesperson (English-Spanish) (Mangone Law Firm, LLC) -> HTTP 429 (Bloqueo anti-bot)
+  URL: https://www.linkedin.com/jobs/view/4492981890/
+[REVISAR_MANUAL] QuickBooks Virtual Assistant (Acute Talent) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=7afec9f10c1c7e40&from=shareddesktop_copy
+[REVISAR_MANUAL] Reclutador freelance - experiencia en sector microfinanzas (DM Soluciones Empresariales) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=87cd041dfee14d3f&from=shareddesktop_copy
+[REVISAR_MANUAL] Data Engineer Mid (RED AMIGO DAL (Konfío)) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=eda0aac80a095eef&from=shareddesktop_copy
+[REVISAR_MANUAL] Data Engineer (RED AMIGO DAL (Konfío)) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=8522e87d09a0f90f&from=shareddesktop_copy
+[REVISAR_MANUAL] Cybersecurity Engineer Jr. (RED AMIGO DAL (Konfío)) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=ba11b1f0154d8cec&from=shareddesktop_copy
+[REVISAR_MANUAL] Cloud Engineer Sr (RED AMIGO DAL (Konfío)) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=96e9d2b6022a2ddd&from=shareddesktop_copy
+[REVISAR_MANUAL] Appointment Setter - Trivium (Trivium) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=f61bd67bc294af28&from=shareddesktop_copy
+[REVISAR_MANUAL] AI Video Creator (Remote, Full-Time) (Bedrock Society Adjusters) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=1907242a7ea5e059&from=shareddesktop_copy
+[REVISAR_MANUAL] Copywriter (Loyalty) (Revolut) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://www.revolut.com/careers/position/ce22b4ab-53e3-4f30-acff-46f536547096/?source=Indeed&lever-source=Indeed
+[REVISAR_MANUAL] Bilingual Sales Representative – Spanish & English (Arete Pest Control) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=6153eac8709a3476&from=shareddesktop_copy
+[REVISAR_MANUAL] Customer Support Agent - LATAM (all genders) (Distribusion Technologies) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=e91fd7e367741208&from=shareddesktop_copy
+[REVISAR_MANUAL] Sales Representative (Pure Moving) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=0cc5d295a62ddbee&from=shareddesktop_copy
+[REVISAR_MANUAL] Cold Caller / Lead Follow-Up Specialist (Gutter Guru) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=a762eb986db80b94&from=shareddesktop_copy
+[REVISAR_MANUAL] Lead Specialist Remote (Team Hired) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=a33dfc5a88a2e37e&from=shareddesktop_copy
+[REVISAR_MANUAL] Sales Representative (No Needle Needed) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=3f44cdd4c2eb34c8&from=shareddesktop_copy
+[REVISAR_MANUAL] Sales Development Representative (Ground Game LLC) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=c915d20b62e505b2&from=shareddesktop_copy
+[REVISAR_MANUAL] Spanish Recruiter (US Non-IT Recruiter - Part-Time) (Silicon Valley Construction Services) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=ee0be61094a254c4&from=shareddesktop_copy
+[REVISAR_MANUAL] Bilingual Social Media Manager (Spanish/English) – Restaurants (Starlight Media) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=89dee0ef4208f451&from=shareddesktop_copy
+[REVISAR_MANUAL] Business Support & Sales Virtual Assistant (Reachout Central) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=c590ca2086fbda7d&from=shareddesktop_copy
+[REVISAR_MANUAL] Social Media Specialist, Short-Form Content (BrightBeam) -> HTTP 403 (Bloqueo anti-bot)
+  URL: https://mx.indeed.com/viewjob?jk=10ec884c5c5bebf5&from=shareddesktop_copy
+
+--- RESUMEN ---
+Activas:        56
+Por correo:     0
+Caídas (404):   6
+Cerradas:       0
+Revisar manual: 38 (LinkedIn/Indeed suelen bloquear scripts)
+Otros errores:  21
+Sin URL:        0
