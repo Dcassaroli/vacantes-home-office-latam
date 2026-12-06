@@ -1747,6 +1747,54 @@
         };
     });
 </script>
+<script type="text/javascript">
+    (function wjAutoDetectCountry() {
+        function normalizeText(str) {
+            return (str || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function detectAndSwitch() {
+            var container = document.querySelector('.wj-multi-container');
+            if (!container) return;
+
+            var mainEl = document.querySelector('main') || document.body;
+            var clone = mainEl.cloneNode(true);
+            clone.querySelectorAll('.wj-multi-container, script, style').forEach(function(el) { el.remove(); });
+
+            var sample = normalizeText(
+                document.title + ' ' +
+                window.location.pathname + ' ' +
+                (clone.textContent || '').slice(0, 1500)
+            );
+
+            var detected = 'mx';
+            if (!/\bmexico\b/.test(sample)) {
+                if (/\bcolombia\b/.test(sample)) {
+                    detected = 'co';
+                } else if (/\bel salvador\b/.test(sample)) {
+                    detected = 'sv';
+                } else if (/\bargentina\b/.test(sample)) {
+                    detected = 'ar';
+                } else if (/\bperu\b/.test(sample)) {
+                    detected = 'pe';
+                } else if (/\b(estados unidos|ee\.?\s*uu\.?|united states|usa)\b/.test(sample)) {
+                    detected = 'us';
+                }
+            }
+
+            if (detected !== 'mx') {
+                var btn = container.querySelector(".wj-tab-btn[onclick*=\"'" + detected + "'\"]");
+                if (btn) wjSwitchTab(detected, btn);
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', detectAndSwitch);
+        } else {
+            detectAndSwitch();
+        }
+    })();
+</script>
 <script type="text/javascript" src="https://uk.whatjobs.com/js/pub/widget-loader-v1.js"></script>
 </div>
 </main>
