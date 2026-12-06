@@ -102,7 +102,8 @@
   {% endif %}
 
   {% if relacionadas %}
-  <h2 class="section-title">Otras vacantes que podrían interesarte</h2>
+  {% include 'whatjobs_widget.html' %}
+<h2 class="section-title">Otras vacantes que podrían interesarte</h2>
   <div class="job-list">
     {% for r in relacionadas %}
     <article class="job-card">

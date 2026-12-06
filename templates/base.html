@@ -43,7 +43,7 @@
     </div>
     -->
     {% endblock %}
-    {% include 'whatjobs_widget.html' %}
+    {% if not vacante %}{% include 'whatjobs_widget.html' %}{% endif %}
 </main>
 
   <footer class="site-footer">
