@@ -104,10 +104,47 @@
 </div>
 
     
-    <!-- WhatJobs Jobbox Widget -->
-<div style="width:100%; max-width:900px; margin: 24px auto;">
+    <!-- WhatJobs Multi-Country Widget -->
+<div class="wj-multi-container" style="width:100%; max-width:900px; margin: 24px auto;">
 <style type="text/css">
-    #pnp-565.pnp-jobswidget-wrapper {
+    .wj-tabs {
+        display       : flex;
+        flex-wrap     : wrap;
+        gap           : 6px;
+        margin-bottom : 10px;
+    }
+
+    .wj-tab-btn {
+        padding       : 6px 12px;
+        font-size     : 13px;
+        font-weight   : 600;
+        color         : #334155;
+        background    : #f1f5f9;
+        border        : 1px solid #cbd5e1;
+        border-radius : 8px;
+        cursor        : pointer;
+        transition    : all 0.15s ease;
+    }
+
+    .wj-tab-btn:hover {
+        background    : #e2e8f0;
+    }
+
+    .wj-tab-btn.active {
+        background    : #1e3a8a;
+        color         : #ffffff;
+        border-color  : #1e3a8a;
+    }
+
+    .wj-panel {
+        display : none;
+    }
+
+    .wj-panel.active {
+        display : block;
+    }
+
+    .wj-multi-container .pnp-jobswidget-wrapper {
         position      : relative;
         font-family   : inherit;
         font-size     : 14px;
@@ -124,7 +161,7 @@
         box-sizing    : border-box;
     }
 
-    #pnp-565 .pnp-widget-header {
+    .wj-multi-container .pnp-widget-header {
         font-size      : 18px;
         font-weight    : 700;
         padding-bottom : 10px;
@@ -133,57 +170,57 @@
         border-bottom  : 1px solid #e2e8f0;
     }
 
-    #pnp-565 .pnp-jobs-content {
+    .wj-multi-container .pnp-jobs-content {
         padding-bottom : 10px;
         color          : #334155;
         overflow-y     : auto;
         max-height     : 260px;
     }
 
-    #pnp-565 .pnp-jobs-content a {
+    .wj-multi-container .pnp-jobs-content a {
         color           : #1d4ed8;
         font-weight     : 600;
         text-decoration : none;
     }
 
-    #pnp-565 .pnp-jobs-content a:hover {
+    .wj-multi-container .pnp-jobs-content a:hover {
         text-decoration : underline;
     }
 
-    #pnp-565 .pnp-jobs-content .pnp-job {
+    .wj-multi-container .pnp-jobs-content .pnp-job {
         padding       : 8px 0;
         border-bottom : 1px solid #f1f5f9;
         color         : #334155;
     }
 
-    #pnp-565 .pnp-pagination {
+    .wj-multi-container .pnp-pagination {
         position : absolute;
         right    : 18px;
         top      : 18px;
     }
 
-    #pnp-565 .pnp-pagination a {
+    .wj-multi-container .pnp-pagination a {
         text-decoration : none;
         color           : #1d4ed8;
         font-weight     : 700;
     }
 
-    #pnp-565 .pnp-searchbox-wrapper {
-        position   : absolute;
-        bottom     : 26px;
-        left       : 20px;
-        right      : 20px;
-        background : #FFFFFF;
-        padding-top: 6px;
+    .wj-multi-container .pnp-searchbox-wrapper {
+        position    : absolute;
+        bottom      : 26px;
+        left        : 20px;
+        right       : 20px;
+        background  : #FFFFFF;
+        padding-top : 6px;
     }
 
-    #pnp-565 .pnp-searchbox-wrapper form {
+    .wj-multi-container .pnp-searchbox-wrapper form {
         display   : flex;
         flex-wrap : wrap;
         gap       : 6px;
     }
 
-    #pnp-565 .pnp-searchbox-wrapper input[type='text'] {
+    .wj-multi-container .pnp-searchbox-wrapper input[type='text'] {
         flex          : 1 1 120px;
         font-size     : 13px;
         padding       : 6px 10px;
@@ -193,7 +230,7 @@
         box-sizing    : border-box;
     }
 
-    #pnp-565 .pnp-searchbox-wrapper input[type='submit'] {
+    .wj-multi-container .pnp-searchbox-wrapper input[type='submit'] {
         padding       : 0 14px;
         height        : 32px;
         font-size     : 13px;
@@ -205,50 +242,168 @@
         cursor        : pointer;
     }
 
-    #pnp-565 .pnp-link {
-        position   : absolute;
-        bottom     : 5px;
-        right      : 20px;
-        font-size  : 11px;
-        color      : #64748b;
+    .wj-multi-container .pnp-link {
+        position  : absolute;
+        bottom    : 5px;
+        right     : 20px;
+        font-size : 11px;
+        color     : #64748b;
     }
 
-    #pnp-565 .pnp-link a {
+    .wj-multi-container .pnp-link a {
         text-decoration : none;
         color           : #64748b !important;
     }
 </style>
-<div id="pnp-565" class="pnp-jobswidget-wrapper" data-id="565">
-    <div class="pnp-widget-header">Más Vacantes Home Office</div>
-    <div id="pnp-jobs-content-565" class="pnp-jobs-content"></div>
-    <div class="pnp-searchbox-wrapper">
-        <form method="post" action="https://es-mx.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
-            <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
-            <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
-            <input type="submit" value="Buscar" class="pnp-find-jobs">
-            <input type="hidden" name="utm_source" class="utm_source" value="7919">
-        </form>
-    </div>
-    <div class="pnp-link"><a title="Job Search" href="https://es-mx.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://es-mx.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+
+<div class="wj-tabs" role="tablist">
+    <button type="button" class="wj-tab-btn active" onclick="wjSwitchTab('mx', this)">México</button>
+    <button type="button" class="wj-tab-btn" onclick="wjSwitchTab('co', this)">Colombia</button>
+    <button type="button" class="wj-tab-btn" onclick="wjSwitchTab('us', this)">EE. UU.</button>
+    <button type="button" class="wj-tab-btn" onclick="wjSwitchTab('sv', this)">El Salvador</button>
+    <button type="button" class="wj-tab-btn" onclick="wjSwitchTab('ar', this)">Argentina</button>
+    <button type="button" class="wj-tab-btn" onclick="wjSwitchTab('pe', this)">Perú</button>
 </div>
+
+<!-- MÉXICO (7919) -->
+<div id="wj-panel-mx" class="wj-panel active">
+    <div id="pnp-mx" class="pnp-jobswidget-wrapper" data-id="mx">
+        <div class="pnp-widget-header">Más Vacantes Home Office — México</div>
+        <div id="pnp-jobs-content-mx" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://es-mx.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
+                <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Buscar" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7919">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://es-mx.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://es-mx.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
+<!-- COLOMBIA (7920) -->
+<div id="wj-panel-co" class="wj-panel">
+    <div id="pnp-co" class="pnp-jobswidget-wrapper" data-id="co">
+        <div class="pnp-widget-header">Más Vacantes Home Office — Colombia</div>
+        <div id="pnp-jobs-content-co" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://co.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
+                <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Buscar" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7920">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://co.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://co.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
+<!-- ESTADOS UNIDOS (7921) -->
+<div id="wj-panel-us" class="wj-panel">
+    <div id="pnp-us" class="pnp-jobswidget-wrapper" data-id="us">
+        <div class="pnp-widget-header">More Remote Jobs — United States</div>
+        <div id="pnp-jobs-content-us" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://www.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Job title..." name="keyword" class="pnp-q" value="remote">
+                <input type="text" placeholder="City or State..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Search" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7921">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://www.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://www.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
+<!-- EL SALVADOR (7922) -->
+<div id="wj-panel-sv" class="wj-panel">
+    <div id="pnp-sv" class="pnp-jobswidget-wrapper" data-id="sv">
+        <div class="pnp-widget-header">Más Vacantes Home Office — El Salvador</div>
+        <div id="pnp-jobs-content-sv" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://sv.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
+                <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Buscar" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7922">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://sv.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://sv.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
+<!-- ARGENTINA (7923) -->
+<div id="wj-panel-ar" class="wj-panel">
+    <div id="pnp-ar" class="pnp-jobswidget-wrapper" data-id="ar">
+        <div class="pnp-widget-header">Más Vacantes Home Office — Argentina</div>
+        <div id="pnp-jobs-content-ar" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://ar.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
+                <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Buscar" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7923">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://ar.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://ar.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
+<!-- PERÚ (7924) -->
+<div id="wj-panel-pe" class="wj-panel">
+    <div id="pnp-pe" class="pnp-jobswidget-wrapper" data-id="pe">
+        <div class="pnp-widget-header">Más Vacantes Home Office — Perú</div>
+        <div id="pnp-jobs-content-pe" class="pnp-jobs-content"></div>
+        <div class="pnp-searchbox-wrapper">
+            <form method="post" action="https://pe.whatjobs.com/searchbox" class="pnp-jobbox" target="_blank">
+                <input type="text" placeholder="Puesto..." name="keyword" class="pnp-q" value="home office">
+                <input type="text" placeholder="Ciudad..." name="location" value="" class="pnp-l">
+                <input type="submit" value="Buscar" class="pnp-find-jobs">
+                <input type="hidden" name="utm_source" class="utm_source" value="7924">
+            </form>
+        </div>
+        <div class="pnp-link"><a title="Job Search" href="https://pe.whatjobs.com" target="_blank" rel="nofollow">jobs</a> by <a href="https://pe.whatjobs.com" title="Job Search" target="_blank" rel="nofollow"><img src="https://static.whatjobs.com/static/ajSite/publisher/img/logo/default.svg" width="75" style="border: 0; vertical-align: middle;" alt="WhatJobs job search"></a></div>
+    </div>
+</div>
+
 <script type="text/javascript">
-    var id = '565';
+    function wjSwitchTab(code, btn) {
+        var container = btn.closest('.wj-multi-container');
+        container.querySelectorAll('.wj-tab-btn').forEach(function(b) { b.classList.remove('active'); });
+        container.querySelectorAll('.wj-panel').forEach(function(p) { p.classList.remove('active'); });
+        btn.classList.add('active');
+        var target = container.querySelector('#wj-panel-' + code);
+        if (target) target.classList.add('active');
+    }
+
     var pnpData = typeof pnpData !== 'undefined' ? pnpData : {};
-    pnpData[id] = {
-        pnp_pub: '7919',
-        pnp_el: 'pnp-jobs-content-565',
-        pnp_q: 'home office',
-        pnp_l: '',
-        pnp_chnl: '',
-        pnp_domain: 'https://api.whatjobs.com',
-        pnp_lmt: '',
-        pnp_size_title: '',
-        pnp_size_desc: '',
-        pnp_radius: '25',
-        pnp_q_variable: '',
-        pnp_l_variable: '',
-        pnp_alt_text: undefined
+    var wjConfigs = {
+        mx: { pub: '7919', q: 'home office' },
+        co: { pub: '7920', q: 'home office' },
+        us: { pub: '7921', q: 'remote' },
+        sv: { pub: '7922', q: 'home office' },
+        ar: { pub: '7923', q: 'home office' },
+        pe: { pub: '7924', q: 'home office' }
     };
+
+    Object.keys(wjConfigs).forEach(function(k) {
+        pnpData[k] = {
+            pnp_pub: wjConfigs[k].pub,
+            pnp_el: 'pnp-jobs-content-' + k,
+            pnp_q: wjConfigs[k].q,
+            pnp_l: '',
+            pnp_chnl: '',
+            pnp_domain: 'https://api.whatjobs.com',
+            pnp_lmt: '',
+            pnp_size_title: '',
+            pnp_size_desc: '',
+            pnp_radius: '25',
+            pnp_q_variable: '',
+            pnp_l_variable: '',
+            pnp_alt_text: undefined
+        };
+    });
 </script>
 <script type="text/javascript" src="https://uk.whatjobs.com/js/pub/widget-loader-v1.js"></script>
 </div>
