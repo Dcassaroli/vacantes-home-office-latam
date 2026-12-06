@@ -43,7 +43,7 @@
     </div>
     -->
     {% endblock %}
-    {% if not vacante %}{% include 'whatjobs_widget.html' %}{% endif %}
+    {% block whatjobs_bottom %}{% include 'whatjobs_widget.html' %}{% endblock %}
   {% include 'careerjet_widget.html' %}
 </main>
 
