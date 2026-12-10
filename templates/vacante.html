@@ -113,8 +113,6 @@
       <p class="job-company">{{ r.empresa }} · {{ r.idioma }}</p>
       <a href="/empleos/{{ r.slug }}/">Ver vacante →</a>
     </article>
-
-  {% include 'careerjet_widget.html' %}
     {% endfor %}
   </div>
   {% endif %}
@@ -123,4 +121,5 @@
 
 {% block ad_footer %}{% endblock %}
 {% block whatjobs_bottom %}{% endblock %}
+
 
