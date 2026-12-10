@@ -1,4 +1,4 @@
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 {% block extra_head %}
 {% if job_schema %}
 <script type="application/ld+json">
@@ -70,6 +70,8 @@
     <p style="font-size: 0.85rem; color: #64748b;">Aviso de seguridad: Nunca pagues dinero ni envíes datos bancarios para aplicar a un empleo. Si detectas un enlace roto o sospechoso, <a href="/contacto/">repórtalo aquí</a>.</p>
   </article>
 
+  {% include 'careerjet_widget.html' %}
+
     {% if articulos_recomendados %}
   <aside class="blog-rec-box" aria-label="Guías recomendadas antes de postularte">
     <div class="blog-rec-header">
@@ -111,6 +113,8 @@
       <p class="job-company">{{ r.empresa }} · {{ r.idioma }}</p>
       <a href="/empleos/{{ r.slug }}/">Ver vacante →</a>
     </article>
+
+  {% include 'careerjet_widget.html' %}
     {% endfor %}
   </div>
   {% endif %}
@@ -119,3 +123,4 @@
 
 {% block ad_footer %}{% endblock %}
 {% block whatjobs_bottom %}{% endblock %}
+
