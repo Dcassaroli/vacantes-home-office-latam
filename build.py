@@ -48,7 +48,7 @@ PAGINAS_LEGALES = [
         <p>¿Encontraste un enlace roto, una vacante vencida o deseas compartir una oportunidad de trabajo remoto legítima para nuestra comunidad en Latinoamérica?</p>
         <h2>Canales de contacto</h2>
         <ul>
-          <li><strong>Correo electrónico:</strong> <a href="mailto:agustinob9@gmail.com">agustinob9@gmail.com</a></li>
+          <li><strong>Correo electrónico:</strong> <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a></li>
           <li><strong>Comunidad en Facebook:</strong> Búscanos como <em>Vacantes Home Office Reales LATAM</em>.</li>
         </ul>
         <p><em>Nota importante:</em> No somos la empresa contratante ni recibimos currículums directamente por correo para las vacantes publicadas. Para postularte, utiliza siempre el botón oficial dentro de cada ficha de empleo.</p>
@@ -59,11 +59,15 @@ PAGINAS_LEGALES = [
         "titulo": "Política de Privacidad",
         "meta_description": "Política de privacidad y tratamiento de datos de Vacantes Home Office Reales LATAM.",
         "contenido_html": """
-        <p>En <strong>Vacantes Home Office Reales LATAM</strong> respetamos tu privacidad. Este sitio web tiene carácter estrictamente informativo y no solicita registro de usuarios ni recopila currículums, contraseñas ni datos bancarios.</p>
+        <p>En <strong>Vacantes Home Office Reales LATAM</strong> respetamos tu privacidad. Este sitio web tiene car?cter estrictamente informativo y no solicita registro de usuarios ni recopila curr?culums, contrase?as ni datos bancarios.</p>
         <h2>Enlaces a sitios de terceros</h2>
-        <p>Cada oferta de empleo contiene un enlace externo hacia el portal oficial de la empresa o plataforma contratante. Una vez que abandonas nuestro sitio, el tratamiento de tus datos personales se rige por las políticas de privacidad de dicha empresa.</p>
+        <p>Cada oferta de empleo contiene un enlace externo hacia el portal oficial de la empresa o plataforma contratante. Una vez que abandonas nuestro sitio, el tratamiento de tus datos personales se rige por las pol?ticas de privacidad de dicha empresa.</p>
         <h2>Publicidad, afiliados y cookies</h2>
-        <p>Para mantener este portal gratuito, podemos incluir enlaces de afiliados (como plataformas de aprendizaje o servicios freelance) y, en el futuro, anuncios gestionados por terceros como Google AdSense, los cuales pueden utilizar cookies para mostrar contenido relevante. Puedes desactivar las cookies en cualquier momento desde la configuración de tu navegador.</p>
+        <p>Para mantener este portal gratuito, incluimos enlaces de afiliados (como plataformas de aprendizaje o servicios freelance) y podemos mostrar anuncios gestionados por proveedores externos, incluido <strong>Google AdSense</strong>.</p>
+        <p>Google y otros proveedores externos utilizan cookies para mostrar anuncios relevantes basados en las visitas anteriores de los usuarios a este sitio web o a otros sitios de Internet. Puedes inhabilitar la publicidad personalizada en cualquier momento desde la <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configuraci?n de anuncios de Google</a> o desactivar las cookies desde la configuraci?n de tu navegador.</p>
+        <h2>Contacto sobre privacidad</h2>
+        <p>Si tienes dudas sobre esta pol?tica o deseas solicitar la revisi?n o eliminaci?n de alg?n contenido, escr?benos a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>.</p>
+        <p><em>?ltima actualizaci?n: diciembre de 2026.</em></p>
         """,
     },
     {
