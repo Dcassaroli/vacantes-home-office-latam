@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vacantes-home-office-latam.pages.dev/sitemap.xml
+Sitemap: https://vacantes-home-office-latam.com/sitemap.xml

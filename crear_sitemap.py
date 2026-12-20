@@ -2,7 +2,7 @@ import json
 import os
 from datetime import date
 
-base_url = "https://vacantes-home-office-latam.pages.dev"
+base_url = "https://vacantes-home-office-latam.com"
 hoy = date.today().isoformat()
 
 with open("data/vacantes.json", "r", encoding="utf-8-sig") as f:

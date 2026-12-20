@@ -21,7 +21,7 @@ for i, v in enumerate(vacantes, start=1):
     slug = v.get("slug", "")
 
     req_texto = "\n".join(f"- {r}" for r in requisitos[:4])
-    url_vacante = f"https://vacantes-home-office-latam.pages.dev/vacantes/{slug}.html" if slug else "https://vacantes-home-office-latam.pages.dev"
+    url_vacante = f"https://vacantes-home-office-latam.com/vacantes/{slug}.html" if slug else "https://vacantes-home-office-latam.com"
 
     post = f"""========================================
 PUBLICACION #{i} - {titulo}
@@ -45,7 +45,7 @@ Postúlate directamente y consulta la ficha completa en nuestro portal oficial:
 {url_vacante}
 
 Consulta más vacantes activas en:
-https://vacantes-home-office-latam.pages.dev
+https://vacantes-home-office-latam.com
 
 #VacantesHomeOfficeRealesLATAM #HomeOfficeLatam #TrabajoRemoto #VacantesHomeOffice #EmpleoRemoto #TrabajarDesdeCasa
 """
