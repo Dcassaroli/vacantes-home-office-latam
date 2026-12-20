@@ -69,7 +69,6 @@
     <p style="font-size: 0.85rem; color: #64748b;">Aviso de seguridad: Nunca pagues dinero ni envíes datos bancarios para aplicar a un empleo. Si detectas un enlace roto o sospechoso, <a href="/contacto/">repórtalo aquí</a>.</p>
   </article>
 
-  {% include 'careerjet_widget.html' %}
 
   {% if articulos_recomendados %}
   <aside class="blog-rec-box" aria-label="Guías recomendadas antes de postularte">
@@ -103,7 +102,6 @@
   {% endif %}
 
   {% if relacionadas %}
-  {% include 'whatjobs_widget.html' %}
   <h2 class="section-title">Otras vacantes que podrían interesarte</h2>
   <div class="job-list">
     {% for r in relacionadas %}
@@ -119,4 +117,3 @@
 {% endblock %}
 
 {% block ad_footer %}{% endblock %}
-{% block whatjobs_bottom %}{% endblock %}
