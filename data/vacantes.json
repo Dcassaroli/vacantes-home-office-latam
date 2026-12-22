@@ -24,7 +24,26 @@
       "Plan de carrera",
       "Después de 3 meses: seguro de gastos médicos, fondo de ahorro y vales de despensa ($1,200 MXN)"
     ],
-    "enlace": "https://mx.indeed.com/viewjob?jk=d8f9802daeb37b7c"
+    "enlace": "https://mx.indeed.com/viewjob?jk=d8f9802daeb37b7c",
+    "horario": "Información no especificada por la empresa o reclutador",
+    "fecha_publicacion": "2026-12-05",
+    "resumen": "Atención al cliente para jugadores de videojuegos exclusivamente por canales escritos (chat, correo electrónico y tickets), sin llamadas. Resolución de dudas y soporte en cuentas perdidas.",
+    "paises": [
+      "México"
+    ],
+    "tipo_contratacion": "Tiempo completo, permanente",
+    "enlace_aplicacion": "https://apply.workable.com/keywords-intl1/j/3B6B6BEFCB",
+    "funciones": [
+      "Atender consultas de jugadores mediante chat, correo electrónico y tickets.",
+      "Resolver dudas relacionadas con videojuegos.",
+      "Proporcionar soporte para la recuperación de cuentas perdidas.",
+      "Gestionar solicitudes exclusivamente por canales escritos, sin llamadas telefónicas."
+    ],
+    "experiencia": "No especificada por la empresa o reclutador.",
+    "categorias": [
+      "atencion-al-cliente",
+      "chat-asistencia-virtual"
+    ]
   },
   {
     "slug": "marketing-digital-deborah-salas-lopez",
@@ -37,7 +56,7 @@
     "modalidad": "100% Remoto (Home Office)",
     "idioma": "Español nativo",
     "experiencia": "Competente en marketing digital y creación de contenido",
-    "salario": "$10,000 - $30,000 MXN/mes (~$508 - $1,520 USD/mes, negociable)",
+    "salario": "A convenir",
     "horario": "Flexible (Freelance)",
     "tipo_contratacion": "Freelance",
     "categorias": [
@@ -256,7 +275,7 @@
     "verificada": true,
     "fecha_publicacion": "2026-12-02",
     "fecha_limite": "2027-01-02",
-    "enlace_aplicacion": "https://www.linkedin.com/jobs/view/4495818094/",
+    "enlace_aplicacion": "https://mx.linkedin.com/jobs/view/ejecutivo-de-prospecci%C3%B3n-b2b-at-implemental-systems-4500672837",
     "resumen": "Prospecta empresas objetivo por teléfono, correo y LinkedIn para agendar reuniones calificadas con el equipo de desarrollo de negocio.",
     "funciones": [
       "Investigar empresas objetivo e identificar tomadores de decisiones.",
@@ -273,7 +292,8 @@
       "Sueldo fijo de $10,000 MXN mensuales + $1,500 MXN por cada reunión calificada.",
       "Trabajo 100% remoto con capacitación desde el primer día.",
       "Crecimiento hacia puestos de desarrollo comercial en equipo internacional."
-    ]
+    ],
+    "estado": "cerrada"
   },
   {
     "slug": "sales-closer-rosenblum-law",
@@ -394,7 +414,8 @@
     "beneficios": [
       "Trabajo 100% remoto con equipo distribuido.",
       "Crecimiento técnico resolviendo retos reales de TI."
-    ]
+    ],
+    "estado": "pausada"
   },
   {
     "slug": "copywriter-mexico-zillow",
@@ -2629,7 +2650,7 @@
     "verificada": true,
     "fecha_publicacion": "2026-11-21",
     "fecha_limite": "",
-    "enlace_aplicacion": "https://www.linkedin.com/jobs/view/4488682348/",
+    "enlace_aplicacion": "https://apply.workable.com/jove/j/2ECDF0A1D0/",
     "resumen": "Representante de soporte al cliente para LATAM en JoVE, resolviendo dudas sobre productos y problemas técnicos en plataforma digital en inglés.",
     "funciones": [
       "Gestionar alto volumen de tickets entrantes, consultas de productos y solicitudes técnicas.",
@@ -2640,7 +2661,8 @@
       "Título universitario (Bachelor's degree).",
       "2+ años de experiencia demostrable en soporte al cliente, idealmente en plataformas digitales.",
       "Inglés excelente escrito y verbal (enviar CV en inglés) y manejo de herramientas como Zendesk, Jira o Salesforce."
-    ]
+    ],
+    "estado": "cerrada"
   },
   {
     "slug": "mortgage-virtual-assistant-latam-cs-outsource",
@@ -3634,7 +3656,8 @@
     "beneficios": [
       "Trabajo 100% remoto desde México en empresa tecnológica global.",
       "Horario fijo de lunes a viernes (11:00 a 20:00 CST)."
-    ]
+    ],
+    "estado": "cerrada"
   },
   {
     "slug": "customer-service-sales-agent-ags-youth-soccer-club",
@@ -3848,7 +3871,8 @@
       "Trabajo 100% remoto + equipo de trabajo.",
       "Seguro de Gastos Médicos Mayores (SGMM) y vacaciones de ley.",
       "Trabajo sobre objetivos y hasta 18 meses sin intereses en comercios afiliados."
-    ]
+    ],
+    "estado": "cerrada"
   },
   {
     "slug": "quickbooks-virtual-assistant-acute-talent",
@@ -4189,7 +4213,8 @@
     "beneficios": [
       "Remote position with high autonomy and direct impact on millions of users.",
       "Strong career growth opportunities in a global fintech leader."
-    ]
+    ],
+    "estado": "cerrada"
   },
   {
     "slug": "ai-video-creator-bedrock-society-adjusters",
@@ -5160,7 +5185,8 @@
     ],
     "beneficios": [
       "Trabajo 100% remoto en horario de Ciudad de México."
-    ]
+    ],
+    "estado": "pausada"
   },
   {
     "slug": "real-estate-cold-caller-selling-my-house-atlanta-mexico",

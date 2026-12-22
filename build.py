@@ -1,4 +1,4 @@
-﻿import json
+import json
 import shutil
 from datetime import date, datetime
 from pathlib import Path
@@ -95,6 +95,11 @@ def load_json(path: Path):
 
 
 def is_active_job(job: dict, today: date) -> bool:
+    estado = (job.get("estado") or "activa").strip().lower()
+
+    if estado in {"pausada", "inactiva", "cerrada"}:
+        return False
+
     limite = (job.get("fecha_limite") or "").strip()
     if not limite:
         return True
@@ -107,6 +112,25 @@ def is_active_job(job: dict, today: date) -> bool:
 def build_job_schema(v: dict) -> str | None:
     if not (v.get("titulo") and v.get("empresa") and v.get("fecha_publicacion") and v.get("resumen")):
         return None
+
+    paises_validos = {
+        "Argentina", "Bahamas", "Bolivia", "Brasil", "Chile",
+        "Colombia", "Costa Rica", "Ecuador", "El Salvador",
+        "Guatemala", "Guyana", "Honduras", "Jamaica", "México",
+        "Nicaragua", "Panamá", "Paraguay", "Perú",
+        "República Dominicana", "Santa Lucía", "Surinam",
+        "Trinidad y Tobago", "Uruguay", "Venezuela",
+    }
+
+    paises_elegibles = [
+        pais.strip()
+        for pais in v.get("paises", [])
+        if isinstance(pais, str) and pais.strip() in paises_validos
+    ]
+
+    if not paises_elegibles:
+        return None
+
     schema = {
         "@context": "https://schema.org/",
         "@type": "JobPosting",
@@ -118,13 +142,19 @@ def build_job_schema(v: dict) -> str | None:
             "name": v["empresa"],
         },
         "jobLocationType": "TELECOMMUTE",
-        "applicantLocationRequirements": [
-            {"@type": "Country", "name": pais} for pais in v.get("paises", ["LATAM"])
-        ],
     }
+
+    if paises_elegibles:
+        schema["applicantLocationRequirements"] = [
+            {"@type": "Country", "name": pais}
+            for pais in paises_elegibles
+        ]
+
     if v.get("fecha_limite"):
         schema["validThrough"] = v["fecha_limite"]
+
     return json.dumps(schema, ensure_ascii=False, indent=2)
+
 
 
 def write_page(rel_path: str, html: str):

@@ -29,7 +29,11 @@
     <p class="job-company" style="font-size: 1.05rem; margin-top: 4px;">{{ v.empresa }}</p>
 
     <div class="detail-grid">
+      {% if v.ubicacion %}
+        <div class="detail-item"><strong>Ubicación</strong>{{ v.ubicacion }}</div>
+      {% else %}
       <div class="detail-item"><strong>Países permitidos</strong>{{ v.paises | join(', ') }}</div>
+      {% endif %}
       <div class="detail-item"><strong>Modalidad</strong>{{ v.modalidad }}</div>
       <div class="detail-item"><strong>Idioma requerido</strong>{{ v.idioma }}</div>
       <div class="detail-item"><strong>Experiencia</strong>{{ v.experiencia }}</div>
