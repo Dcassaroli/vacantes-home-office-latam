@@ -46,7 +46,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "verificada": true
   },
   {
     "slug": "marketing-digital-deborah-salas-lopez",
@@ -91,7 +92,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "software-engineer-analytics-menupp",
@@ -136,7 +138,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "remote-it-sales-executive-famous-it-solutions",
@@ -180,7 +183,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "data-entry-dermocosmetica-tims",
@@ -225,7 +229,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "sales-closer-rosenblum-law",
@@ -268,7 +273,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "asesor-comercial-b2b-cyberpuerta",
@@ -310,7 +316,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "copywriter-mexico-zillow",
@@ -352,7 +359,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "collections-specialist-mca-digital-executive",
@@ -394,7 +402,8 @@
       "Modalidad 100% remota con horario fijo de lunes a viernes."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "analista-de-datos-neogen-corporation",
@@ -438,7 +447,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "community-manager-rush-street-interactive",
@@ -480,7 +490,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "tow-truck-dispatcher-gomez-investments",
@@ -521,7 +532,8 @@
       "Trabajo 100% remoto de tiempo completo."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "administrative-assistant-front-office-casa-de-la-familia",
@@ -562,7 +574,8 @@
       "Modalidad 100% remota (Home Office)."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "sales-customer-service-va-go-hire-virtual",
@@ -604,7 +617,8 @@
       "Entrenamiento pagado de 10 días ($2 USD/hora) y trabajo 100% remoto."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "international-ai-video-creator-nectar-consulting",
@@ -647,7 +661,8 @@
       "Trabajo 100% remoto abierto a candidatos internacionales."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "maestro-espanol-en-linea-yuyu-spanish-academy",
@@ -688,7 +703,8 @@
       "Horarios flexibles, 100% en línea y materiales proporcionados por la academia."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "remote-customer-support-representative-resolv-global",
@@ -730,7 +746,8 @@
       "Modalidad 100% remota desde México."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "video-editor-social-media-designer-virtuel-mexico",
@@ -772,7 +789,8 @@
       "Posibilidad de transición a tiempo completo a largo plazo."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "reclutador-freelance-operadores-gelf-tech",
@@ -813,7 +831,8 @@
       "Horarios flexibles, modalidad 100% remota y capacitación virtual."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "contador-publico-remoto-siconta",
@@ -853,7 +872,8 @@
       "Trabajo 100% remoto con contratación inmediata."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "representante-ventas-independiente-easyorder",
@@ -894,7 +914,8 @@
       "Capacitación en línea, cuenta demo y horarios totalmente flexibles."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "customer-service-representative-abroadworks",
@@ -939,7 +960,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "medico-radiologo-remoto-salud-digna",
@@ -980,7 +1002,8 @@
       "Congreso nacional anual, recertificación, Totalpass y descuentos familiares."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "sales-mx-manager-closers-ibac-consultores",
@@ -1020,7 +1043,8 @@
       "Trabajo 100% remoto con rol de liderazgo internacional."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "ejecutivo-ventas-b2b-digamma-mexico",
@@ -1061,7 +1085,8 @@
       "Horario de lunes a viernes con fines de semana libres y esquema remoto."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "appointment-setter-sdr-b2b-liberty-seller",
@@ -1108,7 +1133,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "especialista-administrativo-campanas-ppc-liberty-seller",
@@ -1154,7 +1180,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "gestion-redes-sociales-marketing-digital-papa-jaime",
@@ -1199,7 +1226,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "editor-video-shorts-gestion-redes-the-lift-co",
@@ -1244,7 +1272,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "editor-de-video-dinamico-the-money-machine-srl",
@@ -1288,7 +1317,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "tiktok-live-host-community-manager-sermar-talent",
@@ -1332,7 +1362,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "remote-sales-closer-koen",
@@ -1376,7 +1407,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "sales-representative-lumo-wallet",
@@ -1422,7 +1454,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "customer-support-lead-verification-specialist-cmsgrowth",
@@ -1468,7 +1501,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "medical-appointment-setter-inbound-leads-clinicflow-ai",
@@ -1512,7 +1546,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "remote-sales-rep-tersoai",
@@ -1558,7 +1593,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "customer-support-associate-tiny-mile",
@@ -1604,7 +1640,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "real-estate-appointment-setter-watson-media-house",
@@ -1651,7 +1688,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "bilingual-repossession-operations-coordinator-dispatcher-ailyn-alfonso",
@@ -1697,7 +1735,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "ecommerce-customer-service-representative-patricia-lancheros",
@@ -1742,7 +1781,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "commercial-cleaning-remote-cold-caller-cleanse-cleaning",
@@ -1787,7 +1827,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "sales-closers-ferdinard-ashonibare",
@@ -1831,7 +1872,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "software-engineer-contract-remote-latam-integral-stack",
@@ -1877,7 +1919,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "virtual-administrative-assistant-jak-concrete-coatings",
@@ -1923,7 +1966,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "remote-appointment-setter-hair-2000",
@@ -1969,7 +2013,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "online-chatter-chat-operator-prashant",
@@ -2013,7 +2058,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "editor-video-freelance-real-estate-eeuu-jp-legacy-group",
@@ -2059,7 +2105,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "ugc-content-creator-spanish-language-specialist-novabeyond",
@@ -2104,7 +2151,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "part-time-rent-collections-specialist-solelec",
@@ -2148,7 +2196,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "customer-service-representative-omnie",
@@ -2194,7 +2243,8 @@
       "Modalidad 100% remota desde casa."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, Toda LATAM"
   },
   {
     "slug": "bilingual-administrative-assistant-solvo-global",
@@ -2238,7 +2288,8 @@
       "Contratación estable por tiempo indeterminado."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "part-time-remote-operations-assistant-la-photo-booth",
@@ -2284,7 +2335,8 @@
       "Posibilidad de horas extra pagadas en temporada alta (diciembre)."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "executive-assistant-empresa-eeuu-latam",
@@ -2337,7 +2389,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, Argentina, Brasil, Chile, Colombia, Costa Rica, Paraguay, Perú, Uruguay"
   },
   {
     "slug": "closer-ejecutivo-ventas-caribbean-region",
@@ -2386,7 +2439,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "Trinidad y Tobago, Guyana, Jamaica, Santa Lucía, Surinam, Bahamas"
   },
   {
     "titulo": "Recruiting Assistant – Remoto (LATAM)",
@@ -2433,7 +2487,8 @@
     ],
     "slug": "recruiting-assistant-remoto-latam-high-light-electric-mendoza-companies",
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, Toda LATAM"
   },
   {
     "titulo": "Appointment Setter / Agendador(a) de Citas (Educación y Coaching)",
@@ -2482,7 +2537,8 @@
     ],
     "slug": "appointment-setter-agendador-a-de-citas-educacion-y-coaching-zen-lingo-lab",
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, Toda LATAM, Centroamérica"
   },
   {
     "titulo": "B2B Cold Caller / SDR (Agencia de Marketing Digital)",
@@ -2528,7 +2584,8 @@
     ],
     "slug": "b2b-cold-caller-sdr-agencia-de-marketing-digital-hype-hyperion-llc",
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "agente-de-ventas-medio-tiempo-x-plora-marketing",
@@ -2572,7 +2629,8 @@
       "Capacitación incluida y horarios flexibles"
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "bilingual-virtual-assistant-receptionist-golean-health",
@@ -2611,7 +2669,8 @@
       "Computadora confiable, diadema e internet estable para trabajo remoto."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "mortgage-virtual-assistant-latam-cs-outsource",
@@ -2649,7 +2708,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "appointment-setter-latam-remote-leverage",
@@ -2687,7 +2747,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "administrative-assistant-latam-remote-leverage",
@@ -2725,7 +2786,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "social-media-assistant-mexico-wing-assistant",
@@ -2764,7 +2826,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "medical-virtual-assistant-remote-leverage",
@@ -2802,7 +2865,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "closer-de-ventas-coca-cola-femsa",
@@ -2838,7 +2902,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "ejecutivo-de-ventas-de-telecomunicaciones-call-center-remoto-sarritel",
@@ -2876,7 +2941,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "telecaller-b2b-saas-sales-latam-market-gupshup",
@@ -2921,7 +2987,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "Chile, Argentina, Colombia, Perú, Ecuador, Paraguay, Uruguay, México"
   },
   {
     "slug": "appointment-setter-remote-mexico-hayk-chakyan",
@@ -2959,7 +3026,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "customer-service-representative-chat-support-cosmo-appliances",
@@ -2997,7 +3065,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "spanish-bilingual-executive-online-assistant-magic",
@@ -3050,7 +3119,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panamá, Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, República Dominicana"
   },
   {
     "slug": "consultor-comercial-b2b-closer-de-ventas-juan-diego-garcia",
@@ -3088,7 +3158,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "auxiliar-resolucion-problemas-notas-credito-solventum",
@@ -3135,7 +3206,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "customer-support-specialist-atrato",
@@ -3180,7 +3252,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "quickbooks-virtual-assistant-acute-talent",
@@ -3227,7 +3300,8 @@
       "Crecimiento profesional con empresas internacionales."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "reclutador-freelance-microfinanzas-dm-soluciones",
@@ -3270,7 +3344,8 @@
       "Pago por evento cubierto ($1,000 a $2,500 MXN) y continuidad en proyectos de alto volumen."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "data-engineer-mid-red-amigo-dal",
@@ -3316,7 +3391,8 @@
       "Crecimiento profesional con tecnologías de vanguardia."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "data-engineer-red-amigo-dal",
@@ -3360,7 +3436,8 @@
       "Ambiente colaborativo y oportunidades de aprendizaje con tecnología moderna."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "cybersecurity-engineer-jr-red-amigo-dal",
@@ -3405,7 +3482,8 @@
       "Paquete de compensación competitivo y desarrollo profesional continuo."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "cloud-engineer-sr-red-amigo-dal",
@@ -3449,7 +3527,8 @@
       "Compensación competitiva y beneficios atractivos."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "appointment-setter-trivium",
@@ -3494,7 +3573,8 @@
       "25 PTO days + 9 paid holidays and ongoing training."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "ai-video-creator-bedrock-society-adjusters",
@@ -3537,7 +3617,8 @@
       "100% remote, full-time permanent role."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "bilingual-sales-representative-arete-pest-control",
@@ -3581,7 +3662,8 @@
       "Work with an established US-based company."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "customer-support-agent-latam-distribusion",
@@ -3630,7 +3712,8 @@
       "Relocation opportunities and strong room for growth."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, Chile, Colombia, Brasil, LATAM"
   },
   {
     "slug": "sales-representative-pure-moving",
@@ -3673,7 +3756,8 @@
       "Comprehensive training and team support."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "cold-caller-lead-follow-up-specialist-gutter-guru",
@@ -3717,7 +3801,8 @@
       "$800 USD/month compensation working with warm quoted leads."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "sales-representative-no-needle-needed",
@@ -3757,7 +3842,8 @@
       "100% remote full-time position."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "lead-specialist-remote-team-hired",
@@ -3802,7 +3888,8 @@
       "Immediate client assignment after certification and career advancement opportunities."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "sales-development-representative-ground-game-llc",
@@ -3846,7 +3933,8 @@
       "100% remote with long-term growth opportunities."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "spanish-recruiter-silicon-valley-construction-services",
@@ -3889,7 +3977,8 @@
       "Commission-based earning structure."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "bilingual-social-media-manager-restaurants-starlight-media",
@@ -3932,7 +4021,8 @@
       "Paid in USD via Wise or PayPal ($175 USD per account, scalable as you take more accounts)."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "business-support-sales-virtual-assistant-reachout-central",
@@ -3978,7 +4068,8 @@
       "Client-specific training on systems, scripts, and workflows."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "social-media-specialist-short-form-content-brightbeam",
@@ -4022,7 +4113,8 @@
       "Focus on creative direction without spending hours in an editing timeline."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM, México"
   },
   {
     "slug": "therapist-psychologist-mexico-mantra-care",
@@ -4065,7 +4157,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "asesor-telefonico-ti-iza-consultores-mexico",
@@ -4108,7 +4201,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "corrector-ingles-especialista-word-verbalia-solutions",
@@ -4150,7 +4244,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM, Global"
   },
   {
     "slug": "home-care-scheduler-bilingue-nadia-collado-latam",
@@ -4195,7 +4290,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, Perú, Argentina, Guatemala, Honduras"
   },
   {
     "slug": "host-tiktok-live-remoto-mexico",
@@ -4235,7 +4331,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "sdr-outbound-sales-bilingue-latam-usd",
@@ -4277,7 +4374,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "Argentina, Colombia, Costa Rica"
   },
   {
     "slug": "administrador-reclutamiento-remoto-cdmx-edomex",
@@ -4317,7 +4415,8 @@
       "Bono equivalente a €10 por cada incorporación confirmada con expediente completo."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "sales-support-specialist-bilingual-turnitin-mexico",
@@ -4358,7 +4457,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "customer-support-specialist-latam-deel",
@@ -4404,7 +4504,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua"
   },
   {
     "slug": "bilingual-sales-call-center-mangone-law-firm-mexico",
@@ -4445,7 +4546,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "sales-executive-high-ticket-nuraya-collection-latam",
@@ -4485,7 +4587,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "real-estate-cold-caller-selling-my-house-atlanta-mexico",
@@ -4525,7 +4628,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "customer-service-representative-veta-virtual-latam",
@@ -4566,7 +4670,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "latam-account-executive-tive-mexico-colombia",
@@ -4608,7 +4713,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, Colombia"
   },
   {
     "slug": "sales-specialist-lead-gen-appointment-setting-atomic-latam",
@@ -4648,7 +4754,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "billing-customer-support-representative-adecco-mexico",
@@ -4690,7 +4797,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "it-support-compliance-specialist-opsarmy-mexico",
@@ -4730,7 +4838,8 @@
     ],
     "fecha_revision_intento": "2026-12-22",
     "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible"
+    "revision_vigencia": "disponible",
+    "ubicacion": "México"
   },
   {
     "slug": "vendedor-implantes-dentales-bilingue-5d-smiles-mexico",
@@ -4769,7 +4878,8 @@
       "Flexibilidad de medio tiempo o tiempo completo desde casa."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "sales-representative-inbound-outbound-staging-with-ai",
@@ -4808,7 +4918,8 @@
       "Modalidad 100% remota con opción de tiempo completo o medio tiempo."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "cold-caller-real-estate-tulsa-homebuyers-mexico",
@@ -4848,7 +4959,8 @@
       "Herramientas de marcación, bases de datos y CRM provistos por la empresa."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México"
   },
   {
     "slug": "remote-spanish-customer-support-softel-solutions-latam",
@@ -4897,7 +5009,8 @@
       "Trabajo 100% remoto de lunes a viernes."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay, Venezuela"
   },
   {
     "slug": "cold-caller-lead-follow-up-specialist-gutter-guru-latam",
@@ -4936,7 +5049,8 @@
       "Modalidad 100% remota."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "LATAM"
   },
   {
     "slug": "setter-ventas-admisiones-cmonit-latam",
@@ -4976,7 +5090,8 @@
       "Trabajo 100% remoto con opción a contrato indefinido."
     ],
     "fecha_revision_intento": "2026-12-22",
-    "revision_vigencia": "revisar"
+    "revision_vigencia": "revisar",
+    "ubicacion": "México, LATAM"
   },
   {
     "slug": "agente-de-seleccion-medio-tiempo-changewst-sas",
