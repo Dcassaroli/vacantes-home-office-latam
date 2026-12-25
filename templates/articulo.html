@@ -1,13 +1,39 @@
 {% extends "base.html" %}
 
 {% block extra_head %}
-{% if art.slug == "como-evitar-estafas-trabajo-remoto-latam" and art.imagen %}
+{% if art.imagen %}
   <meta property="og:image" content="{{ site_url }}{{ art.imagen }}">
   <meta property="og:image:alt" content="{{ art.titulo }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{{ site_url }}{{ art.imagen }}">
   <meta name="twitter:image:alt" content="{{ art.titulo }}">
 {% endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ art.titulo | tojson }},
+    "description": {{ meta_description | tojson }},
+    "datePublished": {{ art.fecha_publicacion | tojson }},
+    "dateModified": {{ (art.fecha_actualizacion or art.fecha_publicacion) | tojson }},
+    "inLanguage": "es",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ (site_url ~ canonical_path) | tojson }}
+    }{% if art.imagen %},
+    "image": [{{ (site_url ~ art.imagen) | tojson }}]{% endif %},
+    "author": {
+      "@type": "Organization",
+      "name": "Equipo editorial de Vacantes Home Office LATAM",
+      "url": {{ (site_url ~ "/sobre-nosotros/") | tojson }}
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Vacantes Home Office LATAM",
+      "url": {{ site_url | tojson }}
+    }
+  }
+  </script>
 {% endblock %}
 
 {% block content %}
@@ -23,7 +49,7 @@
       <span class="badge badge-cat">⏱ Lectura de {{ art.lectura }}</span>
     </div>
     <h1>{{ art.titulo }}</h1>
-    {% if art.slug == "como-evitar-estafas-trabajo-remoto-latam" and art.imagen %}
+    {% if art.imagen %}
     <img
       src="{{ art.imagen }}"
       alt="{{ art.titulo }}"
@@ -35,6 +61,10 @@
     <div style="margin-top: 18px;">
       {{ art.contenido_html | safe }}
     </div>
+    <hr style="margin: 28px 0 16px; border: 0; border-top: 1px solid #e2e8f0;">
+    <p style="font-size: 0.92rem; color: var(--muted); margin: 0;">
+      <strong>Nota editorial:</strong> Guía elaborada con fines informativos por el equipo de Vacantes Home Office LATAM. No somos agencia de reclutamiento ni representamos a las plataformas citadas. Consulta nuestros criterios en <a href="/sobre-nosotros/">Sobre nosotros</a> o escríbenos en <a href="/contacto/">Contacto</a>.
+    </p>
   </article>
 
   <aside class="promo-box">
