@@ -3,10 +3,9 @@
 <section class="hero">
   <div class="container">
     <h1>Empleos Remotos y Home Office Reales para LATAM</h1>
-    <p>Encuentra vacantes verificables para trabajar desde casa en México y toda Latinoamérica: sin experiencia, solo en español, bilingües y freelance.</p>
+    <p>Encuentra vacantes para trabajar desde casa en México y toda Latinoamérica: sin experiencia, solo en español, bilingües y freelance.</p>
     <div class="hero-stats">
       <span class="hero-pill">🌎 100% Remoto en LATAM</span>
-      <span class="hero-pill">✅ Ofertas verificadas</span>
       <span class="hero-pill">🆓 Postulación gratuita</span>
     </div>
   </div>
@@ -100,11 +99,7 @@
       data-experiencia="{{ v.experiencia }}"
       data-paises="{{ v.paises | join(' ') }}">
       <div class="badges">
-        {% if v.verificada %}
-        <span class="badge badge-verified">✔ Oferta verificada</span>
-        {% else %}
-        <span class="badge badge-pending">⏳ En verificación</span>
-        {% endif %}
+        
         {% if v.destacada %}
         <span class="badge badge-featured">★ Destacada</span>
         {% endif %}

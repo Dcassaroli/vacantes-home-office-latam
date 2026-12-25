@@ -31,10 +31,10 @@ PAGINAS_LEGALES = [
         "contenido_html": """
         <p><strong>Vacantes Home Office Reales LATAM</strong> es un portal independiente nacido de nuestra comunidad en Facebook de más de 1,200 miembros dedicados a compartir y encontrar oportunidades reales de trabajo remoto en México y toda Latinoamérica.</p>
         <h2>Nuestra misión</h2>
-        <p>Centralizar vacantes home office verificables, claras y gratuitas en un solo lugar rápido y fácil de consultar desde cualquier celular, evitando intermediarios fraudulentos y ofreciendo guías prácticas para mejorar tu empleabilidad remota.</p>
+        <p>Centralizar vacantes home office , claras y gratuitas en un solo lugar rápido y fácil de consultar desde cualquier celular, evitando intermediarios fraudulentos y ofreciendo guías prácticas para mejorar tu empleabilidad remota.</p>
         <h2>Cómo clasificamos las ofertas</h2>
         <ul>
-          <li><strong>Oferta verificada:</strong> Vacante cuyo enlace directo corresponde al portal oficial de la empresa o plataforma reconocida y cuyos requisitos han sido revisados.</li>
+          <li><strong>:</strong> Vacante cuyo enlace directo corresponde al portal oficial de la empresa o plataforma reconocida y cuyos requisitos han sido revisados.</li>
           <li><strong>Pendiente de confirmación:</strong> Oferta reciente en proceso de validación adicional.</li>
         </ul>
         <p>Nunca cobramos a los candidatos por postularse ni solicitamos pagos para acceder a entrevistas.</p>

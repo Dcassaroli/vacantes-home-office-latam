@@ -20,11 +20,7 @@
     {% for v in vacantes %}
     <article class="job-card {% if v.destacada %}featured{% endif %}">
       <div class="badges">
-        {% if v.verificada %}
-        <span class="badge badge-verified">✔ Oferta verificada</span>
-        {% else %}
-        <span class="badge badge-pending">⏳ En verificación</span>
-        {% endif %}
+        
         <span class="badge badge-cat">{{ v.tipo_contratacion }}</span>
       </div>
       <h2 class="job-title"><a href="/empleos/{{ v.slug }}/">{{ v.titulo }}</a></h2>
