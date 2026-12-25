@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block extra_head %}
+  <meta name="robots" content="noindex, follow">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <article class="content-card prose" style="text-align:center; padding: 40px 24px;">
+    <h1>Página no encontrada (404)</h1>
+    <p>El enlace que consultaste no existe, cambió de dirección o corresponde a una convocatoria que ya fue retirada del portal.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:24px;">
+      <a href="/empleos/" class="btn btn-primary">Ver vacantes disponibles</a>
+      <a href="/blog/" class="btn">Leer guías de trabajo remoto</a>
+    </div>
+  </article>
+</div>
+{% endblock %}

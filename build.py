@@ -391,13 +391,34 @@ def main():
     # 9. Archivo de verificacion de Google Search Console
     write_page("googlea25b83810ea4f0df.html", "google-site-verification: googlea25b83810ea4f0df.html")
 
-# 10. Redirecciones para enlaces antiguos o compartidos con /vacantes/
-    redirects_txt = "\n".join([
+    # 10. Pagina 404 real (desactiva fallback SPA en Cloudflare Pages y evita Soft 404)
+    tpl_404 = env.get_template("404.html")
+    write_page(
+        "404.html",
+        tpl_404.render(
+            **common,
+            meta_title="Página no encontrada | Vacantes Home Office LATAM",
+            meta_description="La página solicitada no está disponible en Vacantes Home Office LATAM.",
+            canonical_path="/404.html",
+        ),
+    )
+
+    # 11. Redirecciones 301 para rutas antiguas (/articulo/*.html, /vacante/*.html y /vacantes/*)
+    reglas_redirects = [
         "/vacantes/social-media-assistant-mexico-wing-assistant.html /empleos/social-media-assistant-mexico-wing-assistant/ 301",
         "/vacantes/* /empleos/:splat 301",
         "/vacantes /empleos/ 301",
-    ]) + "\n"
-    write_page("_redirects", redirects_txt)
+        "/articulo /blog/ 301",
+        "/vacante /empleos/ 301",
+    ]
+    for art in articulos:
+        s = art["slug"]
+        reglas_redirects.append(f"/articulo/{s}.html /blog/{s}/ 301")
+    for v in vacantes:
+        s = v["slug"]
+        reglas_redirects.append(f"/vacante/{s}.html /empleos/{s}/ 301")
+
+    write_page("_redirects", "\n".join(reglas_redirects) + "\n")
 
     print(f"Sitio generado correctamente en {DIST_DIR} ({len(vacantes)} vacantes activas, {len(articulos)} articulos, {len(urls_sitemap)} URLs en sitemap).")
 
