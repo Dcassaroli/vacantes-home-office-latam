@@ -26,62 +26,106 @@ CATEGORIAS = {
 PAGINAS_LEGALES = [
     {
         "slug": "sobre-nosotros",
-        "titulo": "Sobre Nosotros",
-        "meta_description": "Conoce el proyecto Vacantes Home Office Reales LATAM, nuestra misión y cómo verificamos las ofertas de trabajo remoto.",
+        "titulo": "Sobre Nosotros y Criterios Editoriales",
+        "meta_description": "Conoce quién publica Vacantes Home Office LATAM, nuestra finalidad informativa, criterios editoriales y relación con las empresas anunciantes.",
         "contenido_html": """
-        <p><strong>Vacantes Home Office Reales LATAM</strong> es un portal independiente nacido de nuestra comunidad en Facebook de más de 1,200 miembros dedicados a compartir y encontrar oportunidades reales de trabajo remoto en México y toda Latinoamérica.</p>
-        <h2>Nuestra misión</h2>
-        <p>Centralizar vacantes home office , claras y gratuitas en un solo lugar rápido y fácil de consultar desde cualquier celular, evitando intermediarios fraudulentos y ofreciendo guías prácticas para mejorar tu empleabilidad remota.</p>
-        <h2>Cómo clasificamos las ofertas</h2>
+        <p><strong>Vacantes Home Office LATAM</strong> es un portal informativo independiente impulsado junto a nuestra comunidad en Facebook (<em>Vacantes Home Office Reales LATAM</em>, con más de 1,200 integrantes), creado para organizar oportunidades de trabajo remoto y guías prácticas de empleabilidad para personas en México y Latinoamérica.</p>
+
+        <h2>Finalidad del portal</h2>
+        <p>Reunimos en un solo sitio ofertas laborales remotas o híbridas publicadas abiertamente en Internet y elaboramos guías propias sobre preparación de currículum, evaluación de inglés, herramientas de oficina y prevención de fraudes laborales.</p>
+        <p>No somos una agencia de reclutamiento, bolsa de colocación pagada ni representantes de las empresas anunciantes.</p>
+
+        <h2>Criterios editoriales y manejo de vacantes</h2>
         <ul>
-          <li><strong>:</strong> Vacante cuyo enlace directo corresponde al portal oficial de la empresa o plataforma reconocida y cuyos requisitos han sido revisados.</li>
-          <li><strong>Pendiente de confirmación:</strong> Oferta reciente en proceso de validación adicional.</li>
+          <li><strong>Fuentes de postulación:</strong> Priorizamos enlaces que dirijan a la convocatoria original de la empresa, su sistema de reclutamiento (ATS) o la publicación pública del reclutador responsable.</li>
+          <li><strong>Respeto a los datos originales:</strong> Conservamos los países elegibles, requisitos, idiomas, modalidad y condiciones tal como figuran en la convocatoria consultada, indicando cuando un dato (como salario u horario) no fue especificado por el anunciante.</li>
+          <li><strong>Revisión periódica de vigencia:</strong> Revisamos de forma periódica la disponibilidad técnica de los enlaces publicados para retirar convocatorias vencidas o dadas de baja; cuando un sitio externo impide comprobar automáticamente su estado, se aparta para revisión manual antes de decidir su baja.</li>
+          <li><strong>Gratuidad para el lector:</strong> Consultar este portal y acceder a los enlaces de postulación no tiene costo. Tampoco solicitamos pagos, depósitos ni comisiones por ningún proceso.</li>
         </ul>
-        <p>Nunca cobramos a los candidatos por postularse ni solicitamos pagos para acceder a entrevistas.</p>
+
+        <h2>Limitaciones importantes</h2>
+        <p>Dado que las convocatorias pertenecen a terceros ajenos a este portal, no podemos asegurar que una oferta continúe abierta al momento de tu consulta ni certificar los procesos internos de cada empleador. Recomendamos revisar nuestra <a href="/blog/como-evitar-estafas-trabajo-remoto-latam/">guía para identificar señales de alerta en ofertas de trabajo remoto</a> antes de compartir información personal.</p>
         """,
     },
     {
         "slug": "contacto",
         "titulo": "Contacto",
-        "meta_description": "Ponte en contacto con Vacantes Home Office Reales LATAM para reportar enlaces rotos, sugerir vacantes o consultas generales.",
+        "meta_description": "Canales oficiales de contacto de Vacantes Home Office LATAM para reportar enlaces caídos, vacantes cerradas o consultas editoriales.",
         "contenido_html": """
-        <p>¿Encontraste un enlace roto, una vacante vencida o deseas compartir una oportunidad de trabajo remoto legítima para nuestra comunidad en Latinoamérica?</p>
-        <h2>Canales de contacto</h2>
+        <p>Si detectaste un enlace caído, una convocatoria que ya cerró, una publicación con datos inexactos o deseas comunicarte con la administración editorial de <strong>Vacantes Home Office LATAM</strong>, puedes escribirnos por nuestros canales oficiales.</p>
+
+        <h2>Canales de comunicación</h2>
         <ul>
-          <li><strong>Correo electrónico:</strong> <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a></li>
-          <li><strong>Comunidad en Facebook:</strong> Búscanos como <em>Vacantes Home Office Reales LATAM</em>.</li>
+          <li><strong>Correo electrónico editorial:</strong> <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a></li>
+          <li><strong>Comunidad oficial en Facebook:</strong> <em>Vacantes Home Office Reales LATAM</em>.</li>
         </ul>
-        <p><em>Nota importante:</em> No somos la empresa contratante ni recibimos currículums directamente por correo para las vacantes publicadas. Para postularte, utiliza siempre el botón oficial dentro de cada ficha de empleo.</p>
+
+        <h2>Qué solicitudes atendemos por correo</h2>
+        <ul>
+          <li>Reporte de enlaces rotos, vacantes vencidas o anuncios que soliciten cobros indebidos para proceder a su revisión o retiro.</li>
+          <li>Correcciones o solicitudes de baja por parte de empresas titulares sobre fichas recopiladas en el portal.</li>
+          <li>Consultas relacionadas con nuestras guías editoriales, avisos legales o <a href="/politica-de-privacidad/">política de privacidad</a>.</li>
+        </ul>
+
+        <p><strong>Aclaración importante para candidatos:</strong> No somos la empresa contratante, no realizamos entrevistas para las ofertas listadas ni recibimos currículums por correo electrónico. Para postularte a una vacante, utiliza directamente el enlace de la convocatoria original incluido dentro de cada ficha.</p>
         """,
     },
     {
         "slug": "politica-de-privacidad",
         "titulo": "Política de Privacidad",
-        "meta_description": "Política de privacidad y tratamiento de datos de Vacantes Home Office Reales LATAM.",
+        "meta_description": "Política de privacidad, uso de cookies, enlaces externos y transparencia publicitaria de Vacantes Home Office LATAM.",
         "contenido_html": """
-        <p>En <strong>Vacantes Home Office Reales LATAM</strong> respetamos tu privacidad. Este sitio web tiene car?cter estrictamente informativo y no solicita registro de usuarios ni recopila curr?culums, contrase?as ni datos bancarios.</p>
-        <h2>Enlaces a sitios de terceros</h2>
-        <p>Cada oferta de empleo contiene un enlace externo hacia el portal oficial de la empresa o plataforma contratante. Una vez que abandonas nuestro sitio, el tratamiento de tus datos personales se rige por las pol?ticas de privacidad de dicha empresa.</p>
-        <h2>Publicidad, afiliados y cookies</h2>
-        <p>Para mantener este portal gratuito, incluimos enlaces de afiliados (como plataformas de aprendizaje o servicios freelance) y podemos mostrar anuncios gestionados por proveedores externos, incluido <strong>Google AdSense</strong>.</p>
-        <p>Google y otros proveedores externos utilizan cookies para mostrar anuncios relevantes basados en las visitas anteriores de los usuarios a este sitio web o a otros sitios de Internet. Puedes inhabilitar la publicidad personalizada en cualquier momento desde la <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configuraci?n de anuncios de Google</a> o desactivar las cookies desde la configuraci?n de tu navegador.</p>
-        <h2>Contacto sobre privacidad</h2>
-        <p>Si tienes dudas sobre esta pol?tica o deseas solicitar la revisi?n o eliminaci?n de alg?n contenido, escr?benos a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>.</p>
-        <p><em>?ltima actualizaci?n: diciembre de 2026.</em></p>
+        <p>En <strong>Vacantes Home Office LATAM</strong> respetamos la privacidad de nuestros visitantes. Este sitio web tiene carácter estrictamente informativo: no exige registro de cuentas de usuario y no solicita ni almacena currículums, documentos de identidad, contraseñas ni datos bancarios.</p>
+
+        <h2>1. Información de contacto voluntaria</h2>
+        <p>Si decides escribirnos por correo electrónico a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>, utilizaremos tu dirección y el contenido de tu mensaje únicamente para responder a tu consulta o atender el reporte enviado, sin cederlos ni venderlos a terceros con fines comerciales.</p>
+
+        <h2>2. Enlaces a sitios y plataformas de terceros</h2>
+        <p>Las fichas de empleo y las guías editoriales incluyen enlaces externos hacia portales de empresas contratantes, plataformas educativas o fuentes oficiales. Una vez que sigues un enlace externo y abandonas <code>vacantes-home-office-latam.com</code>, la recopilación y el tratamiento de tus datos quedan sujetos exclusivamente a los términos y políticas de privacidad del sitio de destino.</p>
+
+        <h2>3. Cookies, analítica y publicidad (Google AdSense)</h2>
+        <p>Este sitio puede emplear cookies técnicas necesarias para su funcionamiento y servicios de terceros para medición de tráfico o visualización de anuncios publicitarios, incluido <strong>Google AdSense</strong>.</p>
+        <ul>
+          <li>Los proveedores externos, incluido Google, utilizan cookies para mostrar anuncios basados en las visitas anteriores de un usuario a este sitio web o a otros sitios en Internet.</li>
+          <li>El uso de cookies de publicidad permite a Google y a sus socios mostrar anuncios basados en las visitas realizadas a nuestros contenidos u otros sitios de Internet.</li>
+          <li>Los usuarios pueden inhabilitar la publicidad personalizada visitando la página de <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configuración de anuncios de Google</a> o consultando <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>. Asimismo, es posible bloquear o eliminar las cookies desde los ajustes del navegador web.</li>
+        </ul>
+
+        <h2>4. Enlaces de afiliado</h2>
+        <p>Algunas guías formativas incluyen enlaces con identificadores de afiliado hacia plataformas educativas (por ejemplo, Alison), los cuales se señalan expresamente en el propio artículo. Si el lector adquiere un producto opcional elegible tras seguir esos enlaces, el portal puede recibir una comisión sin costo adicional para el usuario.</p>
+
+        <h2>5. Contacto sobre privacidad</h2>
+        <p>Para cualquier duda relacionada con esta política o solicitud de revisión de contenidos, puedes comunicarte a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>.</p>
+        <p><em>Última actualización: 25 de diciembre de 2026.</em></p>
         """,
     },
     {
         "slug": "aviso-legal",
-        "titulo": "Aviso Legal",
-        "meta_description": "Aviso legal, exención de responsabilidad y términos de uso de Vacantes Home Office Reales LATAM.",
+        "titulo": "Aviso Legal y Términos de Uso",
+        "meta_description": "Aviso legal, términos de uso, transparencia comercial y limitación de responsabilidad de Vacantes Home Office LATAM.",
         "contenido_html": """
-        <p><strong>Vacantes Home Office Reales LATAM</strong> actúa únicamente como un medio informativo y recopilador de ofertas de empleo remoto disponibles públicamente en Internet.</p>
-        <h2>Exención de responsabilidad</h2>
+        <p>El acceso y uso de <strong>Vacantes Home Office LATAM</strong> (<code>https://vacantes-home-office-latam.com/</code>) se rige por las presentes condiciones informativas.</p>
+
+        <h2>1. Naturaleza informativa e independencia</h2>
+        <p>Este portal opera exclusivamente como un directorio informativo y espacio de orientación laboral que recopila convocatorias públicas de trabajo remoto y elabora guías propias. No actuamos como empleadores, intermediarios laborales ni representantes oficiales de las compañías citadas.</p>
+
+        <h2>2. Propiedad intelectual y marcas de terceros</h2>
+        <p>Los nombres comerciales, marcas o denominaciones de empresas y plataformas mencionadas en las fichas de empleo o en los artículos pertenecen a sus respectivos titulares y se citan con fines estrictamente descriptivos e informativos para identificar la fuente de cada convocatoria o recurso.</p>
+        <p>La redacción original, compilación y guías editoriales propias del sitio pertenecen a Vacantes Home Office LATAM.</p>
+
+        <h2>3. Condiciones de las ofertas publicadas</h2>
         <ul>
-          <li>No somos empleadores directos ni agencia intermediaria de las empresas mencionadas en las fichas, salvo que se indique explícitamente lo contrario.</li>
-          <li>Las condiciones salariales, horarios, disponibilidad y cierre de vacantes dependen exclusivamente de la empresa contratante y pueden cambiar sin previo aviso.</li>
-          <li>Aunque revisamos las ofertas antes de publicarlas, recomendamos a cada usuario verificar siempre la identidad del empleador y nunca realizar pagos ni transferencias para ser contratado.</li>
+          <li>Los requisitos, países admitidos, horarios, remuneración, vigencia y decisiones de selección dependen en su totalidad de la empresa o entidad anunciante y pueden modificarse o cerrarse sin previo aviso.</li>
+          <li>La presencia de una oferta en este sitio no constituye promesa de contratación ni aval sobre la solvencia o prácticas internas del anunciante.</li>
+          <li>Recomendamos a toda persona interesada comprobar por su cuenta la autenticidad del proceso directamente en los canales oficiales del empleador y abstenerse de realizar pagos para participar en procesos de selección.</li>
         </ul>
+
+        <h2>4. Transparencia comercial</h2>
+        <p>El sostenimiento del portal puede apoyarse en espacios publicitarios identificados y en enlaces de afiliado dentro de artículos formativos seleccionados, declarados de forma visible en cada publicación donde apliquen.</p>
+
+        <h2>5. Reportes y rectificaciones</h2>
+        <p>Cualquier usuario o representante de empresa puede solicitar la actualización o retiro de una ficha escribiendo a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>.</p>
+        <p><em>Última actualización: 25 de diciembre de 2026.</em></p>
         """,
     },
 ]
@@ -323,7 +367,7 @@ def main():
             f"{pag['slug']}/index.html",
             tpl_legal.render(
                 **common,
-                meta_title=f"{pag['titulo']} | Vacantes Home Office Reales LATAM",
+                meta_title=f"{pag['titulo']} | Vacantes Home Office LATAM",
                 meta_description=pag["meta_description"],
                 canonical_path=path,
                 titulo=pag["titulo"],
