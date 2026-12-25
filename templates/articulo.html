@@ -1,4 +1,15 @@
 {% extends "base.html" %}
+
+{% block extra_head %}
+{% if art.slug == "como-evitar-estafas-trabajo-remoto-latam" and art.imagen %}
+  <meta property="og:image" content="{{ site_url }}{{ art.imagen }}">
+  <meta property="og:image:alt" content="{{ art.titulo }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ site_url }}{{ art.imagen }}">
+  <meta name="twitter:image:alt" content="{{ art.titulo }}">
+{% endif %}
+{% endblock %}
+
 {% block content %}
 <div class="container">
   <nav class="breadcrumbs" aria-label="Ruta de navegación">
@@ -12,6 +23,15 @@
       <span class="badge badge-cat">⏱ Lectura de {{ art.lectura }}</span>
     </div>
     <h1>{{ art.titulo }}</h1>
+    {% if art.slug == "como-evitar-estafas-trabajo-remoto-latam" and art.imagen %}
+    <img
+      src="{{ art.imagen }}"
+      alt="{{ art.titulo }}"
+      loading="eager"
+      fetchpriority="high"
+      style="display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:12px;margin:20px 0;"
+    >
+    {% endif %}
     <div style="margin-top: 18px;">
       {{ art.contenido_html | safe }}
     </div>
