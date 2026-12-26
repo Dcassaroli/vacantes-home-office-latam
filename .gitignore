@@ -2,3 +2,16 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Respaldos locales, reportes y utilidades del gestor
+*.bak
+*.bak_*
+*backup*
+*.zip
+*.vbs
+*.bat
+auditoria_*.csv
+auditoria_*.json
+reporte_vigencia.csv
+revision_manual_*.csv
+diagnostico_*.txt
