@@ -411,6 +411,23 @@ def main():
         "/articulo /blog/ 301",
         "/vacante /empleos/ 301",
     ]
+    # Redirecciones 301 automaticas para vacantes retiradas por vigencia
+    import json as _json_h
+    from pathlib import Path as _Path_h
+    _hp = _Path_h('data/vacantes_eliminadas_historico.json')
+    if _hp.exists():
+        _hraw = _json_h.loads(_hp.read_text(encoding='utf-8'))
+        _vact = _json_h.loads(_Path_h('data/vacantes.json').read_text(encoding='utf-8'))
+        _sact = {x.get('slug') for x in _vact if x.get('slug')}
+        _hitems = _hraw if isinstance(_hraw, list) else (_hraw.get('vacantes') or _hraw.get('eliminadas') or _hraw.get('items') or [])
+        _nuevas_301, _vistos_301 = [], set()
+        for _it in _hitems:
+            _sh = _it.get('slug') if isinstance(_it, dict) else str(_it)
+            if _sh and _sh not in _sact and _sh not in _vistos_301:
+                _vistos_301.add(_sh)
+                _nuevas_301.append(f'/empleos/{_sh}/ /empleos/ 301')
+                _nuevas_301.append(f'/empleos/{_sh} /empleos/ 301')
+        reglas_redirects[0:0] = _nuevas_301
     for art in articulos:
         s = art["slug"]
         reglas_redirects.append(f"/articulo/{s}.html /blog/{s}/ 301")
