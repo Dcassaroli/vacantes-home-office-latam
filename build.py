@@ -420,7 +420,17 @@ def main():
 
     write_page("_redirects", "\n".join(reglas_redirects) + "\n")
 
-    print(f"Sitio generado correctamente en {DIST_DIR} ({len(vacantes)} vacantes activas, {len(articulos)} articulos, {len(urls_sitemap)} URLs en sitemap).")
+    # Evitar indexacion del subdominio tecnico .pages.dev sin usar redirecciones
+(Path("dist") / "_headers").write_text(
+    "https://vacantes-home-office-latam.pages.dev/*\n"
+    "  X-Robots-Tag: noindex, nofollow\n\n"
+    "https://*.vacantes-home-office-latam.pages.dev/*\n"
+    "  X-Robots-Tag: noindex, nofollow\n",
+    encoding="utf-8",
+    newline="\n",
+)
+
+print(f"Sitio generado correctamente en {DIST_DIR} ({len(vacantes)} vacantes activas, {len(articulos)} articulos, {len(urls_sitemap)} URLs en sitemap).")
 
 
 if __name__ == "__main__":
