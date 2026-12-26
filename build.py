@@ -92,7 +92,7 @@ PAGINAS_LEGALES = [
         </ul>
 
         <h2>4. Enlaces de afiliado</h2>
-        <p>Algunas guías formativas incluyen enlaces con identificadores de afiliado hacia plataformas educativas (por ejemplo, Alison), los cuales se señalan expresamente en el propio artículo. Si el lector adquiere un producto opcional elegible tras seguir esos enlaces, el portal puede recibir una comisión sin costo adicional para el usuario.</p>
+        <p>Algunas guías formativas incluyen enlaces con identificadores de afiliado hacia plataformas educativas o herramientas para trabajo remoto (por ejemplo, Alison, Airtm o Binance), los cuales se señalan expresamente en el propio artículo. Si el lector adquiere un producto opcional elegible tras seguir esos enlaces, el portal puede recibir una comisión sin costo adicional para el usuario.</p>
 
         <h2>5. Contacto sobre privacidad</h2>
         <p>Para cualquier duda relacionada con esta política o solicitud de revisión de contenidos, puedes comunicarte a <a href="mailto:info@vacantes-home-office-latam.com">info@vacantes-home-office-latam.com</a>.</p>
