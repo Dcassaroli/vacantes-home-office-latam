@@ -1,5 +1,52 @@
 [
   {
+    "slug": "customer-support-associate-tiny-mile",
+    "titulo": "Customer Support Associate",
+    "empresa": "Tiny Mile",
+    "paises": [
+      "México",
+      "LATAM"
+    ],
+    "modalidad": "100% Remote (Home Office)",
+    "idioma": "Spanish (Native) & English (Conversational)",
+    "experiencia": "1-2+ years in Customer Service",
+    "salario": "$5 USD/hour (~$97 MXN/hour; $3 USD/hour during training)",
+    "horario": "Full-time, Friday to Tuesday, 4:00 PM to 11:00 PM",
+    "tipo_contratacion": "Tiempo completo",
+    "categorias": [
+      "bilingues",
+      "atencion-al-cliente",
+      "freelance",
+      "internacionales"
+    ],
+    "verificada": true,
+    "fecha_publicacion": "2026-12-26",
+    "enlace_aplicacion": "https://torre.ai/s/QqiHTJSn2K",
+    "resumen": "Support Pink Bot's robotic delivery fleet coordination via phone, email, and chat by assigning orders, monitoring live deliveries, and resolving service issues.",
+    "funciones": [
+      "Support coordination of Pink Bot's delivery fleet using in-house dispatch software.",
+      "Confirm, assign, and monitor ongoing orders to ensure timely deliveries.",
+      "Communicate reliably with eaters, merchants, and robot pilots via phone, email, and chat.",
+      "Report and troubleshoot service errors and answer incoming inquiries."
+    ],
+    "requisitos": [
+      "1-2+ years of experience in Customer Service.",
+      "Strong written and verbal communication in English and Spanish.",
+      "Strong multitasking, prioritization, and troubleshooting skills.",
+      "Availability Friday to Tuesday, 4:00 PM to 11:00 PM."
+    ],
+    "beneficios": [
+      "$5 USD/hour upon starting full-time work ($3 USD/hour during paid training).",
+      "100% work from home from anywhere."
+    ],
+    "fecha_revision_intento": "2026-12-26",
+    "fecha_verificacion": "2026-12-26",
+    "revision_vigencia": "disponible",
+    "ubicacion": "México, LATAM",
+    "enlace": "https://torre.ai/s/QqiHTJSn2K",
+    "estado": "activa"
+  },
+  {
     "slug": "appointment-setter-sdr-b2b-liberty-seller",
     "titulo": "Appointment Setter - SDR B2B",
     "empresa": "Liberty Seller",
@@ -12,17 +59,15 @@
     "experiencia": "2+ años en venta telefónica B2B, cold calling o agendamiento",
     "salario": "$3.5 USD/hora fijo + $40 USD por cita cualificada (~$920 USD/mes)",
     "horario": "Medio tiempo (4 horas al día, lunes a viernes, horario comercial de México)",
-    "tipo_contratacion": "Medio tiempo",
+    "tipo_contratacion": "Tiempo completo",
     "categorias": [
       "espanol",
       "ventas",
       "medio-tiempo",
       "call-center"
     ],
-    "destacada": false,
     "verificada": true,
     "fecha_publicacion": "2026-12-26",
-    "fecha_limite": "2026-12-25",
     "enlace_aplicacion": "https://torre.ai/s/qSVYW73yci",
     "resumen": "Realiza llamadas en frío B2B a empresas que ya venden en Amazon México para calificar al tomador de decisiones y agendar reuniones con los socios de Liberty Seller, sin necesidad de cerrar ventas.",
     "funciones": [
@@ -42,63 +87,13 @@
       "$40 USD por cada cita cualificada sin tope de ingresos.",
       "Trabajo 100% remoto de medio tiempo (4 horas al día, lunes a viernes)."
     ],
-    "fecha_revision_intento": "2026-12-22",
+    "fecha_revision_intento": "2026-12-26",
     "fecha_verificacion": "2026-12-26",
     "revision_vigencia": "disponible",
     "ubicacion": "México, LATAM",
     "enlace": "https://torre.ai/s/qSVYW73yci",
     "estado": "activa",
-    "fecha": "2026-12-26"
-  },
-  {
-    "slug": "especialista-administrativo-campanas-ppc-liberty-seller",
-    "titulo": "Especialista / Administrativo de Campañas PPC",
-    "empresa": "Liberty Seller",
-    "paises": [
-      "México",
-      "LATAM"
-    ],
-    "modalidad": "100% Remoto (Home Office)",
-    "idioma": "Español fluido (Inglés es un plus)",
-    "experiencia": "Experiencia previa comprobable gestionando campañas de Amazon PPC",
-    "salario": "$250 a $600 USD/mes (~$4,850 a $11,600 MXN/mes)",
-    "horario": "Inicio medio tiempo (4 hrs/día, 20 hrs/semana) con proyección a 8 hrs/día",
-    "tipo_contratacion": "Medio tiempo (con proyección a tiempo completo)",
-    "categorias": [
-      "espanol",
-      "medio-tiempo",
-      "administracion-y-finanzas"
-    ],
-    "destacada": false,
-    "verificada": true,
-    "fecha_publicacion": "2026-12-26",
-    "fecha_limite": "2026-12-25",
-    "enlace_aplicacion": "https://torre.ai/s/sscgwjRfLp",
-    "resumen": "Gestiona diariamente campañas de Amazon PPC (Sponsored Products, Brands y Display) para varias cuentas, optimizando pujas, palabras clave y rentabilidad.",
-    "funciones": [
-      "Crear y optimizar diariamente campañas de PPC en Amazon (pujas, presupuestos, keywords y segmentaciones).",
-      "Escalar campañas rentables controlando métricas de ACOS y TACOS.",
-      "Analizar términos de búsqueda e informes de rendimiento para detectar oportunidades.",
-      "Generar reportes periódicos claros y gestionar varias cuentas cumpliendo plazos."
-    ],
-    "requisitos": [
-      "Experiencia previa gestionando campañas de Amazon PPC (imprescindible).",
-      "Dominio de métricas clave: ACOS, TACOS, ROAS, CTR y CVR.",
-      "Perfil analítico, ordenado, autónomo y español fluido.",
-      "Se valora Helium 10, bulk operations, SEO en Amazon e inglés."
-    ],
-    "beneficios": [
-      "Modalidad 100% remota.",
-      "Inicio a media jornada con $250 USD/mes y crecimiento a jornada completa por $600 USD/mes.",
-      "Desarrollo profesional en agencia especializada en Amazon."
-    ],
-    "fecha_revision_intento": "2026-12-22",
-    "fecha_verificacion": "2026-12-26",
-    "revision_vigencia": "disponible",
-    "ubicacion": "México, LATAM",
-    "enlace": "https://torre.ai/s/sscgwjRfLp",
-    "estado": "activa",
-    "fecha": "2026-12-26"
+    "id": "appointment-setter-sdr-b2b-liberty-seller"
   },
   {
     "id": "keywords-studios-videogames-customer-service-escrito",

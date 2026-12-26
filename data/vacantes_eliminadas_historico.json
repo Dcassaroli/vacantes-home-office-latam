@@ -1498,57 +1498,6 @@
     "motivo_eliminacion": "Fecha límite oficial vencida (2026-12-25)."
   },
   {
-    "slug": "customer-support-associate-tiny-mile",
-    "titulo": "Customer Support Associate",
-    "empresa": "Tiny Mile",
-    "paises": [
-      "México",
-      "LATAM"
-    ],
-    "modalidad": "100% Remote (Home Office)",
-    "idioma": "Spanish (Native) & English (Conversational)",
-    "experiencia": "1-2+ years in Customer Service",
-    "salario": "$5 USD/hour (~$97 MXN/hour; $3 USD/hour during training)",
-    "horario": "Full-time, Friday to Tuesday, 4:00 PM to 11:00 PM",
-    "tipo_contratacion": "Freelance / Full-time",
-    "categorias": [
-      "bilingues",
-      "atencion-al-cliente",
-      "freelance",
-      "internacionales"
-    ],
-    "destacada": false,
-    "verificada": true,
-    "fecha_publicacion": "2026-11-25",
-    "fecha_limite": "2026-12-25",
-    "enlace_aplicacion": "https://torre.ai/s/2S6CRPcT1v",
-    "resumen": "Support Pink Bot's robotic delivery fleet coordination via phone, email, and chat by assigning orders, monitoring live deliveries, and resolving service issues.",
-    "funciones": [
-      "Support coordination of Pink Bot's delivery fleet using in-house dispatch software.",
-      "Confirm, assign, and monitor ongoing orders to ensure timely deliveries.",
-      "Communicate reliably with eaters, merchants, and robot pilots via phone, email, and chat.",
-      "Report and troubleshoot service errors and answer incoming inquiries."
-    ],
-    "requisitos": [
-      "1-2+ years of experience in Customer Service.",
-      "Strong written and verbal communication in English and Spanish.",
-      "Strong multitasking, prioritization, and troubleshooting skills.",
-      "Availability Friday to Tuesday, 4:00 PM to 11:00 PM."
-    ],
-    "beneficios": [
-      "$5 USD/hour upon starting full-time work ($3 USD/hour during paid training).",
-      "100% work from home from anywhere."
-    ],
-    "fecha_revision_intento": "2026-12-22",
-    "fecha_verificacion": "2026-12-22",
-    "revision_vigencia": "disponible",
-    "ubicacion": "México, LATAM",
-    "enlace": "https://torre.ai/s/2S6CRPcT1v",
-    "estado": "activa",
-    "fecha_eliminacion": "2026-12-26T03:44:45",
-    "motivo_eliminacion": "Fecha límite oficial vencida (2026-12-25)."
-  },
-  {
     "slug": "real-estate-appointment-setter-watson-media-house",
     "titulo": "Real Estate Appointment Setter (Remote, Full Time, US Central Hours)",
     "empresa": "Watson Media House",
